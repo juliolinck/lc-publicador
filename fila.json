@@ -2505,6 +2505,44 @@
    "erro": "passou 6:08:04.747806 do horário sem ser publicado"
   },
   {
+   "id": "N047",
+   "titulo": "TJAC: banco ressarce golpe do falso advogado",
+   "tipo": "carrossel",
+   "quando_utc": "2026-11-29T14:00:00Z",
+   "quando_local": "29/11/2026 11:00",
+   "arquivos": [
+    "midia/N047/01.jpg",
+    "midia/N047/02.jpg",
+    "midia/N047/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "A 1ª Turma Recursal do Acre condenou um banco a devolver R$ 10.434,30 a vítimas do golpe do falso advogado. A transferência fugia do perfil do cliente, o sistema do banco chegou a sinalizar a operação, e mesmo assim nada foi feito para contê-la.\n\nA decisão reforça um ponto: ter alertas de fraude não basta se eles não levam a nenhuma providência. Avisar o banco rapidamente e pedir o MED do Pix faz diferença.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: Portal Acre (27/11/2026).\n\n#golpedopix #falsoadvogado #direitodoconsumidor #bancos #pix #lcassessoria",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
+   "id": "N048",
+   "titulo": "RJ cresce entre micro e pequenas empresas",
+   "tipo": "carrossel",
+   "quando_utc": "2026-11-29T20:00:00Z",
+   "quando_local": "29/11/2026 17:00",
+   "arquivos": [
+    "midia/N048/01.jpg",
+    "midia/N048/02.jpg",
+    "midia/N048/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "O número de microempresas em recuperação judicial cresceu 237% desde o início de 2023, segundo o Monitor RGF-BizDoc. Micro, pequenas e médias já respondem por 87,2% dos processos no Brasil.\n\nNas petições do 3º trimestre, o custo do crédito e dos juros aparece como causa em 16% dos casos, contra 9% antes. Conhecer o que o contrato bancário cobra de fato é o primeiro passo para negociar.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: Brasil em Folhas, com dados do Monitor RGF-BizDoc (29/11/2026).\n\n#recuperacaojudicial #pequenasempresas #creditoempresarial #juros #dividabancaria #lcassessoria",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
    "id": "R66",
    "titulo": "Vários consignados comendo o seu benefício? A lei limita",
    "tipo": "reel",

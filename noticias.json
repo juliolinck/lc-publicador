@@ -321,6 +321,20 @@
    "titulo": "BC: juros e inadimplência das famílias sobem em outubro",
    "data": "2026-11-27",
    "ao_ar": "28/11/2026 17:00"
+  },
+  {
+   "id": "N047",
+   "url": "https://portalacre.com.br/2026/11/justica-do-acre-condena-banco-do-brasil-a-ressarcir-mais-de-r-10-mil-a-vitimas-do-golpe-do-falso-advogado/",
+   "titulo": "TJAC: banco ressarce golpe do falso advogado",
+   "data": "2026-11-27",
+   "ao_ar": "29/11/2026 11:00"
+  },
+  {
+   "id": "N048",
+   "url": "https://brasilemfolhas.com.br/2026/11/recuperacao-judicial-cresce-entre-micro-e-pequenas-empresas-no-brasil/",
+   "titulo": "RJ cresce entre micro e pequenas empresas",
+   "data": "2026-11-29",
+   "ao_ar": "29/11/2026 17:00"
   }
  ],
  "guardadas": [
@@ -337,6 +351,13 @@
    "fonte": "Jornal do Comércio",
    "data": "2026-11-27",
    "resumo": "RS encerrou o 3º tri de 2026 com 791 empresas em recuperação judicial, só 10 a mais que no trimestre anterior; Estado foi ultrapassado pelo PR no ranking. Texto completo atrás de paywall: conferir a fonte dos dados antes de usar."
+  },
+  {
+   "url": "https://correiodoestado.com.br/economia/2026/11/27/agro-concentra-metade-dos-pedidos-de-recuperacao-judicial.html",
+   "titulo": "Agro concentra metade das RJs em MS",
+   "fonte": "Correio do Estado",
+   "data": "2026-11-27",
+   "resumo": "Painel RGF-Bizdoc (dados da Receita): em 30/09/2026, 149 empresas em RJ em MS, 74 do agro (49,7%); 93,3% médias, pequenas ou micro; Brasil tem 8.478 empresas em RJ. Mesma família de dados da notícia N048 (RGF-BizDoc): evitar usar em seguida."
   }
  ]
 }
