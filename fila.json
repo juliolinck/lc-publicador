@@ -2518,10 +2518,10 @@
    "capa": "",
    "legenda": "A 1ª Turma Recursal do Acre condenou um banco a devolver R$ 10.434,30 a vítimas do golpe do falso advogado. A transferência fugia do perfil do cliente, o sistema do banco chegou a sinalizar a operação, e mesmo assim nada foi feito para contê-la.\n\nA decisão reforça um ponto: ter alertas de fraude não basta se eles não levam a nenhuma providência. Avisar o banco rapidamente e pedir o MED do Pix faz diferença.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: Portal Acre (27/11/2026).\n\n#golpedopix #falsoadvogado #direitodoconsumidor #bancos #pix #lcassessoria",
    "validar_juridico": false,
-   "status": "pendente",
+   "status": "perdido",
    "tentativas": 0,
    "resultado": {},
-   "erro": ""
+   "erro": "passou 6:05:03.876352 do horário sem ser publicado"
   },
   {
    "id": "N048",
