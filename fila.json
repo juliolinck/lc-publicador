@@ -2620,6 +2620,44 @@
    "erro": "passou 6:08:13.271745 do horário sem ser publicado"
   },
   {
+   "id": "N050",
+   "titulo": "Serasa: 13º salário vai para dívidas",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-01T14:00:00Z",
+   "quando_local": "01/12/2026 11:00",
+   "arquivos": [
+    "midia/N050/01.jpg",
+    "midia/N050/02.jpg",
+    "midia/N050/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "Pesquisa da Serasa com o Instituto Opinion Box mostra que 42% de quem vai gastar o 13º pretende pagar dívidas, e 21% quer limpar o nome.\n\nAntes de fechar acordo, vale saber quanto da dívida é juro, tarifa ou seguro, e se a parcela nova cabe no seu mês. Um acordo bem feito começa pelo contrato.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: Serasa, via Aqui Notícias (30/11/2026).\n\n#13salario #dividas #renegociacao #limpanome #educacaofinanceira #lcassessoria\n\nFonte: Serasa / Aqui Notícias (30/11/2026).",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
+   "id": "N051",
+   "titulo": "MS: agro é metade das empresas em RJ",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-01T20:00:00Z",
+   "quando_local": "01/12/2026 17:00",
+   "arquivos": [
+    "midia/N051/01.jpg",
+    "midia/N051/02.jpg",
+    "midia/N051/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "Em Mato Grosso do Sul, 149 empresas estavam em recuperação judicial ao fim de setembro, e metade é do agronegócio. Quase todas são micro, pequenas ou médias.\n\nJuros altos, custos de produção e menos crédito rural estão entre as causas apontadas. Para quem tem empresa, conhecer o custo real de cada contrato bancário é o primeiro passo de qualquer renegociação.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: Campo Grande News (25/11/2026).\n\n#recuperacaojudicial #agronegocio #pequenasempresas #creditorural #dividabancaria #lcassessoria",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
    "id": "R49",
    "titulo": "Empresa: renegocie antes da execução",
    "tipo": "reel",

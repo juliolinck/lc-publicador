@@ -342,6 +342,20 @@
    "titulo": "STJ: Tema 1414 do cartão consignado",
    "data": "2026-11-28",
    "ao_ar": "30/11/2026 11:00"
+  },
+  {
+   "id": "N050",
+   "url": "https://aquinoticias.com/2026/11/4-em-cada-10-capixabas-pretendem-usar-o-13o-salario-para-pagar-dividas-revela-pesquisa/",
+   "titulo": "Serasa: 13º salário vai para dívidas",
+   "data": "2026-11-30",
+   "ao_ar": "01/12/2026 11:00"
+  },
+  {
+   "id": "N051",
+   "url": "https://www.campograndenews.com.br/economia/agro-concentra-metade-das-149-empresas-em-recuperacao-judicial-em-ms",
+   "titulo": "MS: agro é metade das empresas em RJ",
+   "data": "2026-11-25",
+   "ao_ar": "01/12/2026 17:00"
   }
  ],
  "guardadas": [
@@ -358,13 +372,6 @@
    "fonte": "Jornal do Comércio",
    "data": "2026-11-27",
    "resumo": "RS encerrou o 3º tri de 2026 com 791 empresas em recuperação judicial, só 10 a mais que no trimestre anterior; Estado foi ultrapassado pelo PR no ranking. Texto completo atrás de paywall: conferir a fonte dos dados antes de usar."
-  },
-  {
-   "url": "https://correiodoestado.com.br/economia/2026/11/27/agro-concentra-metade-dos-pedidos-de-recuperacao-judicial.html",
-   "titulo": "Agro concentra metade das RJs em MS",
-   "fonte": "Correio do Estado",
-   "data": "2026-11-27",
-   "resumo": "Painel RGF-Bizdoc (dados da Receita): em 30/09/2026, 149 empresas em RJ em MS, 74 do agro (49,7%); 93,3% médias, pequenas ou micro; Brasil tem 8.478 empresas em RJ. Mesma família de dados da notícia N048 (RGF-BizDoc): evitar usar em seguida."
   }
  ]
 }
