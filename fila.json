@@ -2614,10 +2614,10 @@
    "capa": "midia/R72/capa.jpg",
    "legenda": "Recebeu ligação ou mensagem oferecendo um acordo imperdível para a sua dívida? Pode ser golpe. 🚩\n\n⚠️ Banco não pede senha nem código.\n⚠️ Boleto de acordo enviado por mensagem merece desconfiança.\n⚠️ Pressa para pagar hoje é sinal de alerta.\n\nConfirme sempre nos canais oficiais do banco antes de pagar qualquer coisa.\n\n💬 Já recebeu uma proposta assim? Conta como foi.\n👉 Comente GOLPE que a gente te manda o checklist antigolpe no direct.\n📤 Mande para quem está negociando dívida agora.\n\nLC Assessoria · revisão de contratos bancários · Porto Alegre/RS\nAnálise do seu contrato pelo WhatsApp (link na bio).\n\n#golpe #renegociacao #boletofalso #portoalegre",
    "validar_juridico": false,
-   "status": "pendente",
+   "status": "perdido",
    "tentativas": 0,
    "resultado": {},
-   "erro": ""
+   "erro": "passou 6:08:13.271745 do horário sem ser publicado"
   },
   {
    "id": "R49",
