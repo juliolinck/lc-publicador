@@ -1,0 +1,29 @@
+{
+  "manifest_version": "0.3",
+  "name": "stf-jurisprudencia",
+  "display_name": "STF Jurisprudência",
+  "version": "1.0.0",
+  "description": "Pesquisa jurisprudência, lê julgados e o inteiro teor de acórdãos diretamente no portal oficial do Supremo Tribunal Federal.",
+  "long_description": "Conector próprio que consulta o portal jurisprudencia.stf.jus.br. Pesquisa acórdãos, decisões monocráticas, súmulas, repercussão geral e informativos, com filtros por relator, órgão julgador, classe, número do processo, UF e datas. O STF não publica API documentada; o conector usa o endpoint interno do portal, que pode mudar sem aviso.",
+  "author": { "name": "Linck Advogados Associados" },
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/server/index.js"]
+    }
+  },
+  "tools": [
+    { "name": "stf_pesquisar", "description": "Pesquisa jurisprudência no portal do STF." },
+    { "name": "stf_obter_documento", "description": "Recupera um julgado completo pelo identificador." },
+    { "name": "stf_inteiro_teor", "description": "Lê o inteiro teor (PDF) de um acórdão." },
+    { "name": "stf_diagnostico", "description": "Testa o acesso ao portal e lista os campos devolvidos." }
+  ],
+  "keywords": ["stf", "jurisprudencia", "direito"],
+  "license": "UNLICENSED",
+  "compatibility": {
+    "platforms": ["darwin", "win32", "linux"],
+    "runtimes": { "node": ">=18.0.0" }
+  }
+}
