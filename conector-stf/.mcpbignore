@@ -1,0 +1,5 @@
+test/
+scripts/
+*.mcpb
+README.md
+node_modules/.package-lock.json

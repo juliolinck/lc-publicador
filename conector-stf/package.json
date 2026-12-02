@@ -1,0 +1,21 @@
+{
+  "name": "conector-stf",
+  "version": "1.0.0",
+  "description": "Servidor MCP que liga o Claude ao portal de jurisprudência do Supremo Tribunal Federal.",
+  "type": "module",
+  "main": "server/index.js",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test test/*.test.js",
+    "pacote": "node scripts/empacotar.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "unpdf": "1.9.1",
+    "zod": "3.25.76"
+  }
+}
