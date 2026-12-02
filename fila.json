@@ -2692,6 +2692,25 @@
    "erro": ""
   },
   {
+   "id": "N052",
+   "titulo": "Serasa: 9,5 mi de empresas inadimplentes",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-02T14:00:00Z",
+   "quando_local": "02/12/2026 11:00",
+   "arquivos": [
+    "midia/N052/01.jpg",
+    "midia/N052/02.jpg",
+    "midia/N052/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "O número de empresas inadimplentes chegou a 9,5 milhões em outubro, recorde da série da Serasa Experian. As dívidas negativadas somam R$ 254,2 bilhões, e 95,2% dos CNPJs são micro e pequenas empresas.\n\nBancos e cartões respondem por 19,4% dessas dívidas. Para quem tem empresa, conhecer o custo real de cada contrato bancário é o primeiro passo de qualquer renegociação.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: Serasa Experian, via Brasil em Folhas (01/12/2026).\n\n#inadimplencia #pequenasempresas #capitaldegiro #dividabancaria #renegociacao #lcassessoria",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
    "id": "C29",
    "titulo": "Como funciona a análise do seu contrato na LC",
    "tipo": "carrossel",
@@ -2709,6 +2728,25 @@
    ],
    "capa": "",
    "legenda": "Quer saber se o seu contrato tem cobrança abusiva? Veja como funciona a análise na LC Assessoria. 📄\n\nTudo começa por entender o seu contrato: diagnóstico claro, caminho escolhido com você e acompanhamento em cada etapa. Sem promessa de resultado, porque cada contrato é diferente.\n\n💬 Ficou alguma dúvida sobre como funciona? Pergunte aqui.\n📤 Mande para quem precisa organizar as dívidas.\n\nAnálise do seu contrato pelo WhatsApp (link na bio).\n\n#lcassessoria #revisaodecontrato #contratobancario #portoalegre",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
+   "id": "N053",
+   "titulo": "RS: inadimplência de consumidores sobe 2,86%",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-02T20:00:00Z",
+   "quando_local": "02/12/2026 17:00",
+   "arquivos": [
+    "midia/N053/01.jpg",
+    "midia/N053/02.jpg",
+    "midia/N053/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "No Rio Grande do Sul, a inadimplência dos consumidores subiu 2,86% entre janeiro e setembro, segundo dados do SPC Brasil divulgados pela Federação Varejista do RS. A dívida média por pessoa negativada chegou a R$ 5,6 mil.\n\nO tempo médio de atraso também aumentou, para 29,1 meses. Quanto mais antiga a dívida, mais importante é conferir como o saldo foi calculado antes de aceitar qualquer acordo.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: Federação Varejista do RS / SPC Brasil, via Brasil em Folhas (01/12/2026).\n\n#inadimplencia #riograndedosul #portoalegre #dividas #negativacao #lcassessoria",
    "validar_juridico": false,
    "status": "pendente",
    "tentativas": 0,

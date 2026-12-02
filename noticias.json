@@ -356,6 +356,20 @@
    "titulo": "MS: agro é metade das empresas em RJ",
    "data": "2026-11-25",
    "ao_ar": "01/12/2026 17:00"
+  },
+  {
+   "id": "N052",
+   "url": "https://brasilemfolhas.com.br/2026/12/brasil-atinge-recorde-de-9-5-milhoes-de-empresas-inadimplentes/",
+   "titulo": "Serasa: 9,5 mi de empresas inadimplentes",
+   "data": "2026-12-01",
+   "ao_ar": "02/12/2026 11:00"
+  },
+  {
+   "id": "N053",
+   "url": "https://brasilemfolhas.com.br/2026/12/inadimplencia-de-consumidores-gauchos-sobe-2-86-em-nove-meses/",
+   "titulo": "RS: inadimplência de consumidores sobe 2,86%",
+   "data": "2026-12-01",
+   "ao_ar": "02/12/2026 17:00"
   }
  ],
  "guardadas": [
@@ -372,6 +386,13 @@
    "fonte": "Jornal do Comércio",
    "data": "2026-11-27",
    "resumo": "RS encerrou o 3º tri de 2026 com 791 empresas em recuperação judicial, só 10 a mais que no trimestre anterior; Estado foi ultrapassado pelo PR no ranking. Texto completo atrás de paywall: conferir a fonte dos dados antes de usar."
+  },
+  {
+   "url": "https://conjur.com.br/2026-dez-01/banco-nao-pode-debitar-credito-rural-em-conta-se-cliente-revoga-autorizacao/",
+   "titulo": "Juiz proíbe banco de manter débito automático de crédito rural após revogação",
+   "fonte": "Consultor Jurídico",
+   "data": "2026-12-01",
+   "resumo": "2ª Vara Cível de Mara Rosa (GO), tutela de urgência: cancelamento do débito automático de cinco operações de crédito rural (R$ 1,68 mi originais) e suspensão da cobrança por 90 dias; juiz invocou o Tema 1.085 do STJ (desconto em conta só enquanto houver autorização)."
   }
  ]
 }
