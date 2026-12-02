@@ -2686,10 +2686,10 @@
    "capa": "",
    "legenda": "Hoje às 20h tem live em collab sobre dívida bancária de pequenas empresas.\nVamos falar de capital de giro, antecipação de recebíveis, aval dos sócios e renegociação.\nMande sua pergunta na caixinha e ative o lembrete.\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n#live #empresa #pequenaempresa #capitaldegiro #dividas #gestaofinanceira",
    "validar_juridico": false,
-   "status": "pendente",
+   "status": "perdido",
    "tentativas": 0,
    "resultado": {},
-   "erro": ""
+   "erro": "passou 6:05:32.103764 do horário sem ser publicado"
   },
   {
    "id": "N052",
