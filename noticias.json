@@ -370,16 +370,23 @@
    "titulo": "RS: inadimplência de consumidores sobe 2,86%",
    "data": "2026-12-01",
    "ao_ar": "02/12/2026 17:00"
+  },
+  {
+   "id": "N054",
+   "url": "https://www.infomoney.com.br/economia/bc-avalia-que-pressao-sobre-situacao-financeira-das-familias-aumentou/",
+   "titulo": "BC: renda comprometida com dívidas é recorde",
+   "data": "2026-12-02",
+   "ao_ar": "03/12/2026 11:00"
+  },
+  {
+   "id": "N055",
+   "url": "https://www.canalrural.com.br/economia/inadimplencia-de-produtores-no-credito-rural-sobe-para-96-em-outubro/",
+   "titulo": "Crédito rural: inadimplência de 9,6% em outubro",
+   "data": "2026-11-27",
+   "ao_ar": "03/12/2026 17:00"
   }
  ],
  "guardadas": [
-  {
-   "url": "https://conjur.com.br/2026-nov-25/stj-encara-nova-rodada-sobre-modulacao-da-tese-do-deposito-na-execucao/",
-   "titulo": "STJ discute pela quarta vez modulação da tese do depósito na execução",
-   "fonte": "ConJur",
-   "data": "2026-11-25",
-   "resumo": "Corte Especial, EREsp 2.084.474 (conferir número; links citam 2092574), rel. Nancy Andrighi: julgamento virtual iniciado em 18/11 retirado de pauta por destaque de Raul Araújo; será reiniciado presencialmente. Discute se a revisão do Tema 677 (2022: depósito judicial não libera o devedor de juros e correção) vale para depósitos anteriores. Pendente."
-  },
   {
    "url": "https://www.jornaldocomercio.com/economia/2026/11/1271903-recuperacoes-judiciais-desaceleram-no-rs-mas-numero-de-empresas-em-crise-bate-recorde.html",
    "titulo": "Recuperações judiciais desaceleram no RS",

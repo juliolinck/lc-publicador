@@ -2771,6 +2771,44 @@
    "erro": "passou 6:01:49.675203 do horário sem ser publicado"
   },
   {
+   "id": "N054",
+   "titulo": "BC: renda comprometida com dívidas é recorde",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-03T14:00:00Z",
+   "quando_local": "03/12/2026 11:00",
+   "arquivos": [
+    "midia/N054/01.jpg",
+    "midia/N054/02.jpg",
+    "midia/N054/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "O Banco Central informou que a parcela da renda das famílias comprometida com dívidas chegou à máxima da série histórica de 21 anos. A avaliação está na ata do Comitê de Estabilidade Financeira, divulgada em 2 de dezembro.\n\nPara o BC, o principal fator são os juros das modalidades mais caras, sobretudo o cartão de crédito. O comitê também pediu cautela adicional dos bancos na concessão de crédito.\n\nSe a sua renda está presa em parcelas, vale olhar o contrato com calma antes de assumir uma nova dívida ou fechar um acordo.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: Banco Central, ata do Comef, via InfoMoney/Reuters (02/12/2026).\n\n#endividamento #bancocentral #cartaodecredito #juros #dividas #lcassessoria\n\nFonte: Banco Central (ata do Comef), via InfoMoney/Reuters (02/12/2026).",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
+   "id": "N055",
+   "titulo": "Crédito rural: inadimplência de 9,6% em outubro",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-03T20:00:00Z",
+   "quando_local": "03/12/2026 17:00",
+   "arquivos": [
+    "midia/N055/01.jpg",
+    "midia/N055/02.jpg",
+    "midia/N055/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "A inadimplência dos produtores rurais pessoas físicas no crédito com recursos direcionados chegou a 9,6% em outubro, contra 8,6% em setembro, segundo dados do Banco Central. O recorde da série é de 9,7%, registrado em agosto.\n\nNas operações com taxas de mercado, o índice foi a 17,2%. O crédito rural segue regras específicas, e conhecê-las faz diferença na hora de renegociar.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: Banco Central, via Canal Rural/Estadão Conteúdo (27/11/2026).\n\n#creditorural #agronegocio #produtorrural #inadimplencia #dividas #lcassessoria",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
    "id": "R71",
    "titulo": "Pix parcelado é empréstimo: olhe o CET antes",
    "tipo": "reel",
