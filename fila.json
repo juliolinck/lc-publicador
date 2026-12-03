@@ -2765,10 +2765,10 @@
    "capa": "midia/V16/capa.jpg",
    "legenda": "Seu nome foi negativado por uma dívida já paga, que não é sua ou com valor errado? ⚠️\n\nA negativação indevida pode gerar a retirada do nome dos cadastros e indenização por dano moral. Junte os comprovantes de pagamento e a consulta do seu CPF: quanto antes você agir, mais fácil é provar.\n\n💬 Quando foi a última vez que você consultou seu CPF?\n👉 Comente NOME que a gente te manda no direct como consultar de graça.\n\nLC Assessoria · revisão de contratos bancários · Porto Alegre/RS\nAnálise do seu contrato pelo WhatsApp (link na bio).\n\n#negativacao #nomesujo #danomoral #portoalegre",
    "validar_juridico": false,
-   "status": "pendente",
+   "status": "perdido",
    "tentativas": 0,
    "resultado": {},
-   "erro": ""
+   "erro": "passou 6:01:49.675203 do horário sem ser publicado"
   },
   {
    "id": "R71",
