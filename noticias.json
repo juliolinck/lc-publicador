@@ -398,29 +398,36 @@
    "titulo": "Desenrola 3.0: votação da MP adiada para 8/12",
    "data": "2026-12-03",
    "ao_ar": "04/12/2026 17:00"
+  },
+  {
+   "id": "N058",
+   "url": "https://consumidormoderno.com.br/reclamacoes-consumidor-gov-bancos",
+   "titulo": "Consumidor.gov.br: queixas sobre empréstimos crescem",
+   "data": "2026-12-04",
+   "ao_ar": "05/12/2026 11:00"
+  },
+  {
+   "id": "N059",
+   "url": "https://conjur.com.br/2026-dez-01/banco-nao-pode-debitar-credito-rural-em-conta-se-cliente-revoga-autorizacao/",
+   "titulo": "GO: Justiça suspende débito automático de crédito rural",
+   "data": "2026-12-01",
+   "ao_ar": "05/12/2026 17:00"
   }
  ],
  "guardadas": [
-  {
-   "url": "https://www.jornaldocomercio.com/economia/2026/11/1271903-recuperacoes-judiciais-desaceleram-no-rs-mas-numero-de-empresas-em-crise-bate-recorde.html",
-   "titulo": "Recuperações judiciais desaceleram no RS",
-   "fonte": "Jornal do Comércio",
-   "data": "2026-11-27",
-   "resumo": "RS encerrou o 3º tri de 2026 com 791 empresas em recuperação judicial, só 10 a mais que no trimestre anterior; Estado foi ultrapassado pelo PR no ranking. Texto completo atrás de paywall: conferir a fonte dos dados antes de usar."
-  },
-  {
-   "url": "https://conjur.com.br/2026-dez-01/banco-nao-pode-debitar-credito-rural-em-conta-se-cliente-revoga-autorizacao/",
-   "titulo": "Juiz proíbe banco de manter débito automático de crédito rural após revogação",
-   "fonte": "Consultor Jurídico",
-   "data": "2026-12-01",
-   "resumo": "2ª Vara Cível de Mara Rosa (GO), tutela de urgência: cancelamento do débito automático de cinco operações de crédito rural (R$ 1,68 mi originais) e suspensão da cobrança por 90 dias; juiz invocou o Tema 1.085 do STJ (desconto em conta só enquanto houver autorização)."
-  },
   {
    "url": "https://consumidormoderno.com.br/inadimplencia-2027-consumidores-empresas/",
    "titulo": "Serasa: taxa de recuperação de dívidas cai para cerca de 60%",
    "fonte": "Consumidor Moderno",
    "data": "2026-12-03",
    "resumo": "Economista da Serasa Experian: recuperação média de dívidas (pagas ou renegociadas em 60 dias) caiu de cerca de 70% em meados de 2023 para cerca de 60%; negativados em instituições financeiras cresceram 77% entre dez/2019 e jul/2026; consignado privado somou cerca de R$ 100 bi em 12 meses até out/2026."
+  },
+  {
+   "url": "https://www.letsmoney.com.br/credito/recovery-venda-carteiras-inadimplentes-27-bi-outubro/",
+   "titulo": "Venda de carteiras de dívidas soma R$ 27 bi até outubro",
+   "fonte": "Let's Money",
+   "data": "2026-12-04",
+   "resumo": "Levantamento da Recovery: R$ 27 bi em carteiras inadimplentes vendidas de jan a out/2026 por 30 cedentes; outubro teve o maior volume do ano (+16% sobre out/2025); oferta de fintechs e bancos digitais 132% maior; projeção de R$ 54 bi no ano (estimativa). Regra CMN/BC obriga o banco a seguir atendendo o cliente após a cessão a partir de 1/11/2027."
   }
  ]
 }
