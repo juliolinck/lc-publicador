@@ -2899,10 +2899,10 @@
    "capa": "midia/R11/capa.jpg",
    "legenda": "Seu carro foi apreendido pelo banco? O relógio já está correndo. ⏳\n\nDepois da apreensão do carro, a lei prevê um prazo curto para o devedor agir e, em regra, é preciso pagar a integralidade da dívida pendente.\nPassado o prazo, o banco consolida a propriedade.\n\n💬 Você sabia que o prazo depois da apreensão é curto? Responda SABIA ou NÃO SABIA.\n👉 Comente CARRO que a gente te manda no direct o que fazer nos primeiros dias.\n\nLC Assessoria · revisão de contratos bancários · Porto Alegre/RS\nAnálise do seu contrato pelo WhatsApp (link na bio).\n\n#buscaeapreensao #financiamentodeveiculo #carrofinanciado #portoalegre",
    "validar_juridico": true,
-   "status": "pendente",
+   "status": "perdido",
    "tentativas": 0,
    "resultado": {},
-   "erro": ""
+   "erro": "passou 6:02:24.690890 do horário sem ser publicado"
   },
   {
    "id": "A09",
