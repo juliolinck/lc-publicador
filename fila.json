@@ -2977,6 +2977,25 @@
    "erro": "passou 6:00:36.817607 do horário sem ser publicado"
   },
   {
+   "id": "N060",
+   "titulo": "Venda de carteiras de dívidas soma R$ 27 bi",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-06T14:00:00Z",
+   "quando_local": "06/12/2026 11:00",
+   "arquivos": [
+    "midia/N060/01.jpg",
+    "midia/N060/02.jpg",
+    "midia/N060/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "Credores como bancos, financeiras e fintechs venderam R$ 27 bilhões em carteiras de dívidas atrasadas entre janeiro e outubro de 2026, segundo levantamento da Recovery. Outubro teve o maior volume do ano.\n\nQuando a dívida é vendida, quem cobra passa a ser outra empresa, mas as condições do contrato não mudam. Antes de fechar acordo com o novo credor, vale conferir se o saldo cobrado corresponde ao que foi contratado.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: Let's Money, com dados da Recovery (04/12/2026).\n\n#dividas #renegociacao #direitodoconsumidor #educacaofinanceira #nomesujo #lcassessoria",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
    "id": "R20",
    "titulo": "Renegociar sozinho ou com assessoria?",
    "tipo": "reel",
@@ -2987,6 +3006,25 @@
    ],
    "capa": "midia/R20/capa.jpg",
    "legenda": "Vai renegociar a dívida sozinho com o banco? Leia antes. 🤝\n\nRenegociar sozinho costuma significar aceitar a proposta do banco. Com uma análise antes, você sabe o que pode ser questionado e negocia com argumentos.\nVale pedir ajuda quando a dívida é alta, os juros parecem fora da média ou já houve várias renegociações.\n\n💬 Você já renegociou sozinho? Valeu a pena? Conta aqui.\n👉 Comente ACORDO que a gente te manda no direct o que conferir antes de aceitar.\n\nLC Assessoria · revisão de contratos bancários · Porto Alegre/RS\nAnálise do seu contrato pelo WhatsApp (link na bio).\n\n#renegociacao #dividas #acordo #portoalegre",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
+   "id": "N061",
+   "titulo": "Assertiva: 78% veem alta da inadimplência",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-06T20:00:00Z",
+   "quando_local": "06/12/2026 17:00",
+   "arquivos": [
+    "midia/N061/01.jpg",
+    "midia/N061/02.jpg",
+    "midia/N061/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "Para 78% dos profissionais de crédito ouvidos pela Assertiva, a inadimplência aumentou nos últimos 12 meses. O histórico de atrasos virou o principal motivo para recusar crédito, à frente do endividamento elevado e do score baixo.\n\nCom as empresas mais seletivas, organizar as dívidas existentes vem antes de pedir crédito novo. Conferir taxas e encargos dos contratos em aberto é o primeiro passo.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: Let's Money, com dados da Assertiva (04/12/2026).\n\n#credito #inadimplencia #pequenasempresas #score #educacaofinanceira #lcassessoria",
    "validar_juridico": false,
    "status": "pendente",
    "tentativas": 0,

@@ -412,6 +412,20 @@
    "titulo": "GO: Justiça suspende débito automático de crédito rural",
    "data": "2026-12-01",
    "ao_ar": "05/12/2026 17:00"
+  },
+  {
+   "id": "N060",
+   "url": "https://letsmoney.com.br/credito/recovery-venda-carteiras-inadimplentes-27-bi-outubro/",
+   "titulo": "Venda de carteiras de dívidas soma R$ 27 bi",
+   "data": "2026-12-04",
+   "ao_ar": "06/12/2026 11:00"
+  },
+  {
+   "id": "N061",
+   "url": "https://letsmoney.com.br/credito/assertiva-inadimplencia-recusa-credito-pesquisa/",
+   "titulo": "Assertiva: 78% veem alta da inadimplência",
+   "data": "2026-12-04",
+   "ao_ar": "06/12/2026 17:00"
   }
  ],
  "guardadas": [
@@ -421,13 +435,6 @@
    "fonte": "Consumidor Moderno",
    "data": "2026-12-03",
    "resumo": "Economista da Serasa Experian: recuperação média de dívidas (pagas ou renegociadas em 60 dias) caiu de cerca de 70% em meados de 2023 para cerca de 60%; negativados em instituições financeiras cresceram 77% entre dez/2019 e jul/2026; consignado privado somou cerca de R$ 100 bi em 12 meses até out/2026."
-  },
-  {
-   "url": "https://www.letsmoney.com.br/credito/recovery-venda-carteiras-inadimplentes-27-bi-outubro/",
-   "titulo": "Venda de carteiras de dívidas soma R$ 27 bi até outubro",
-   "fonte": "Let's Money",
-   "data": "2026-12-04",
-   "resumo": "Levantamento da Recovery: R$ 27 bi em carteiras inadimplentes vendidas de jan a out/2026 por 30 cedentes; outubro teve o maior volume do ano (+16% sobre out/2025); oferta de fintechs e bancos digitais 132% maior; projeção de R$ 54 bi no ano (estimativa). Regra CMN/BC obriga o banco a seguir atendendo o cliente após a cessão a partir de 1/11/2027."
   }
  ]
 }
