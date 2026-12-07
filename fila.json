@@ -3049,6 +3049,25 @@
    "erro": "passou 6:06:48.053436 do horário sem ser publicado"
   },
   {
+   "id": "N062",
+   "titulo": "TO: bancos condenados por golpe do Vale Gás",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-07T14:00:00Z",
+   "quando_local": "07/12/2026 11:00",
+   "arquivos": [
+    "midia/N062/01.jpg",
+    "midia/N062/02.jpg",
+    "midia/N062/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "Golpistas usaram fotos do rosto e dos documentos de uma aposentada de Palmas (TO), colhidas por um falso agente do Vale Gás, para abrir uma conta digital e contratar consignados no nome dela.\n\nNa sexta-feira (4), a 1ª Vara Cível de Palmas condenou os bancos a devolver em dobro os valores descontados e a pagar R$ 10 mil de danos morais. A sentença considerou falha de segurança abrir conta com endereço falso e liberar valores incompatíveis com o perfil da cliente. Ainda cabe recurso.\n\nDesconto de empréstimo que você não contratou não precisa ser aceito. Guarde extratos e contracheques e peça ao banco a cópia do contrato.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\nFonte: Portal O Norte (05/12/2026).\n\n#consignado #golpe #aposentados #direitodoconsumidor #dividas #LCAssessoria",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
    "id": "R24",
    "titulo": "Entrou na Justiça, o nome limpa na hora?",
    "tipo": "reel",
@@ -3059,6 +3078,25 @@
    ],
    "capa": "midia/R24/capa.jpg",
    "legenda": "Alguém prometeu limpar seu nome na hora entrando na Justiça? Cuidado. ⚠️\n\nEntrar na Justiça não limpa o nome automaticamente. Isso depende de decisão do juiz e de requisitos, como mostrar que a cobrança é questionável.\nDesconfie de quem promete nome limpo imediato.\n\n💬 Já te prometeram nome limpo rápido? Conta aqui.\n👉 Comente NOME que a gente te manda no direct o que a Justiça pode e não pode fazer.\n\nLC Assessoria · revisão de contratos bancários · Porto Alegre/RS\nAnálise do seu contrato pelo WhatsApp (link na bio).\n\n#nomelimpo #nomesujo #revisional #portoalegre",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
+   "id": "N063",
+   "titulo": "MPMEs: inadimplência sobe nos bancos",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-07T20:00:00Z",
+   "quando_local": "07/12/2026 17:00",
+   "arquivos": [
+    "midia/N063/01.jpg",
+    "midia/N063/02.jpg",
+    "midia/N063/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "A inadimplência das micro, pequenas e médias empresas subiu nos grandes bancos no 3º trimestre. No Bradesco, os atrasos acima de 90 dias nessa carteira foram de 3,7% para 4,9% em um ano; no Banco do Brasil, chegaram a 9,46% em setembro.\n\nSegundo a reportagem, parte da alta vem do fim da carência de empréstimos com garantia do FGI e do FGO, como os do Pronampe e do PEAC.\n\nSe a parcela cheia apertou o caixa, a hora de rever o contrato é antes do primeiro atraso.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\nFonte: Capital Aberto (30/11/2026).\n\n#pequenasempresas #pronampe #credito #inadimplencia #capitaldegiro #LCAssessoria",
    "validar_juridico": false,
    "status": "pendente",
    "tentativas": 0,
