@@ -440,16 +440,23 @@
    "titulo": "MPMEs: inadimplência sobe nos bancos",
    "data": "2026-11-30",
    "ao_ar": "07/12/2026 17:00"
+  },
+  {
+   "id": "N064",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/feirao-serasa-limpa-nome-e-prorrogado-ate-18-de-dezembro-nas-agencias-dos-correios",
+   "titulo": "Feirão Serasa prorrogado até 18/12",
+   "data": "2026-12-07",
+   "ao_ar": "08/12/2026 11:00"
+  },
+  {
+   "id": "N065",
+   "url": "https://consumidormoderno.com.br/inadimplencia-2027-consumidores-empresas/",
+   "titulo": "Serasa: empresa inadimplente tem 7 dívidas",
+   "data": "2026-12-03",
+   "ao_ar": "08/12/2026 17:00"
   }
  ],
  "guardadas": [
-  {
-   "url": "https://consumidormoderno.com.br/inadimplencia-2027-consumidores-empresas/",
-   "titulo": "Serasa: taxa de recuperação de dívidas cai para cerca de 60%",
-   "fonte": "Consumidor Moderno",
-   "data": "2026-12-03",
-   "resumo": "Economista da Serasa Experian: recuperação média de dívidas (pagas ou renegociadas em 60 dias) caiu de cerca de 70% em meados de 2023 para cerca de 60%; negativados em instituições financeiras cresceram 77% entre dez/2019 e jul/2026; consignado privado somou cerca de R$ 100 bi em 12 meses até out/2026."
-  },
   {
    "url": "https://brasilemfolhas.com.br/2026/12/stj-decide-que-banco-responde-por-golpe-de-falso-gerente/",
    "titulo": "STJ: banco responde por golpe do falso gerente",

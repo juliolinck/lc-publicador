@@ -3121,6 +3121,25 @@
    "erro": "passou 6:01:52.311143 do horário sem ser publicado"
   },
   {
+   "id": "N064",
+   "titulo": "Feirão Serasa prorrogado até 18/12",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-08T14:00:00Z",
+   "quando_local": "08/12/2026 11:00",
+   "arquivos": [
+    "midia/N064/01.jpg",
+    "midia/N064/02.jpg",
+    "midia/N064/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "O Feirão Serasa Limpa Nome foi prorrogado até 18 de dezembro. Dá para consultar e negociar pelo site e app da Serasa ou, sem taxa, nas agências dos Correios, com documento oficial com foto. Os descontos podem chegar a 99%, conforme o credor.\n\nBancos e financeiras são o principal segmento entre os credores da campanha. Antes de fechar, confira se a parcela cabe no mês e se o acordo quita a dívida inteira.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\nFonte: Agência Gov (07/12/2026).\n\n#limpanome #renegociacao #dividas #serasa #educacaofinanceira #LCAssessoria",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
    "id": "A13",
    "titulo": "Assédio de consumo: ofertas insistentes de empréstimo",
    "tipo": "reel",
@@ -3131,6 +3150,25 @@
    ],
    "capa": "midia/A13/capa.jpg",
    "legenda": "Ligações todos os dias, mensagens, oferta de consignado logo após a aposentadoria. Isso tem nome na lei: assédio de consumo. 📵\n\nO CDC proíbe assediar ou pressionar o consumidor para contratar crédito, principalmente idosos, analfabetos, doentes ou pessoas vulneráveis.\n\n1️⃣ Não contrate nada por telefone sob pressão.\n2️⃣ Cadastre seu número no Não Me Perturbe.\n3️⃣ Guarde prints e registros das ligações.\n\n💬 Você recebe ligação oferecendo empréstimo toda semana? Responda SIM ou NÃO.\n👉 Comente CONSIGNADO que a gente te manda no direct o que fazer para parar as ligações.\n\nLC Assessoria · revisão de contratos bancários · Porto Alegre/RS\nAnálise do seu contrato pelo WhatsApp (link na bio).\nAvatar gerado por IA.\n\n#assediodeconsumo #consignado #aposentado #portoalegre",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
+   "id": "N065",
+   "titulo": "Serasa: empresa inadimplente tem 7 dívidas",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-08T20:00:00Z",
+   "quando_local": "08/12/2026 17:00",
+   "arquivos": [
+    "midia/N065/01.jpg",
+    "midia/N065/02.jpg",
+    "midia/N065/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "Segundo dados da Serasa Experian apresentados no CCX Summit, cada empresa inadimplente acumula, em média, sete dívidas, com R$ 26.823,47 em atraso por CNPJ. São 9,5 milhões de empresas negativadas, cerca de 9 milhões micro e pequenas.\n\nO score também depende dos sócios: sem negativação na empresa e nos sócios, 52% dos CNPJs passam de 500 pontos; com os dois negativados, apenas 5,6%.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\nFonte: Consumidor Moderno (03/12/2026).\n\n#pequenasempresas #inadimplencia #capitaldegiro #credito #score #LCAssessoria",
    "validar_juridico": false,
    "status": "pendente",
    "tentativas": 0,
