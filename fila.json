@@ -3206,10 +3206,10 @@
    "capa": "",
    "legenda": "Reportagem do Estado de Minas relata decisão da Terceira Turma do STJ que responsabilizou um banco pelo golpe do falso gerente: uma cliente de 83 anos perdeu R$ 84 mil em três transações no mesmo dia, todas fora do seu perfil.\n\nO critério é o histórico do cliente. Quando o banco não identifica nem bloqueia movimentações atípicas, pode responder pelo prejuízo. Quando as operações são compatíveis com o perfil, a tendência é o contrário.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: Estado de Minas (03/12/2026).\n\n#golpebancario #falsacentral #STJ #direitodoconsumidor #banco #seguranca",
    "validar_juridico": false,
-   "status": "pendente",
+   "status": "perdido",
    "tentativas": 0,
    "resultado": {},
-   "erro": ""
+   "erro": "passou 6:06:31.097659 do horário sem ser publicado"
   },
   {
    "id": "R28",
