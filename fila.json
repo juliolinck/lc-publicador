@@ -3246,6 +3246,25 @@
    "erro": "passou 6:05:10.302933 do horário sem ser publicado"
   },
   {
+   "id": "N067",
+   "titulo": "CNC: endividamento sobe a 81,8% em novembro",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-10T14:00:00Z",
+   "quando_local": "10/12/2026 11:00",
+   "arquivos": [
+    "midia/N067/01.jpg",
+    "midia/N067/02.jpg",
+    "midia/N067/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "A pesquisa de endividamento da CNC de novembro mostrou 81,8% das famílias com dívidas, perto do recorde de 82% registrado em agosto. A inadimplência recuou para 29,2%, e 12% dizem que não conseguirão pagar as contas em atraso.\n\nO cartão de crédito segue como principal dívida, presente em 85,7% dos casos. Entre as famílias com renda de até 3 salários mínimos, a inadimplência chega a 38,3%.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: Gazeta do Povo, com dados da CNC (09/12/2026).\n\n#endividamento #inadimplencia #cartaodecredito #financaspessoais #renegociacao #LCAssessoria",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
    "id": "R32",
    "titulo": "Parcelar a fatura ou pegar empréstimo pessoal?",
    "tipo": "reel",
@@ -3256,6 +3275,25 @@
    ],
    "capa": "midia/R32/capa.jpg",
    "legenda": "Não vai dar para pagar a fatura inteira? 💳\n\nParcelar a fatura ou pegar empréstimo pessoal? Compare o CET e o total pago nas duas opções.\nNo nosso exemplo, a diferença foi de R$ 600. Escolha pelo menor custo total.\n\n💬 Você costuma parcelar a fatura ou pegar empréstimo? Responda PARCELO ou EMPRÉSTIMO.\n👉 Comente CARTÃO que a gente te manda no direct como comparar o custo das duas opções.\n\nLC Assessoria · revisão de contratos bancários · Porto Alegre/RS\nAnálise do seu contrato pelo WhatsApp (link na bio).\n\n#cartaodecredito #fatura #emprestimo #portoalegre",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
+   "id": "N068",
+   "titulo": "Serasa: inadimplência rural bate recorde de 9%",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-10T20:00:00Z",
+   "quando_local": "10/12/2026 17:00",
+   "arquivos": [
+    "midia/N068/01.jpg",
+    "midia/N068/02.jpg",
+    "midia/N068/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "Levantamento da Serasa Experian com dados do Cadastro Positivo mostra que o crédito rural concedido a pessoas físicas caiu 26,6% no segundo trimestre de 2026, para R$ 34,3 bilhões.\n\nNo mesmo período, a inadimplência da população rural chegou a 9%, maior patamar da série. Com bancos e demais instituições financeiras, a taxa passou de 6,7% para 8,1% em um ano.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: InfoMoney, com dados da Serasa Experian (09/12/2026).\n\n#agronegocio #creditorural #produtorrural #inadimplencia #renegociacao #LCAssessoria",
    "validar_juridico": false,
    "status": "pendente",
    "tentativas": 0,
