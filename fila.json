@@ -3276,10 +3276,10 @@
    "capa": "midia/R32/capa.jpg",
    "legenda": "Não vai dar para pagar a fatura inteira? 💳\n\nParcelar a fatura ou pegar empréstimo pessoal? Compare o CET e o total pago nas duas opções.\nNo nosso exemplo, a diferença foi de R$ 600. Escolha pelo menor custo total.\n\n💬 Você costuma parcelar a fatura ou pegar empréstimo? Responda PARCELO ou EMPRÉSTIMO.\n👉 Comente CARTÃO que a gente te manda no direct como comparar o custo das duas opções.\n\nLC Assessoria · revisão de contratos bancários · Porto Alegre/RS\nAnálise do seu contrato pelo WhatsApp (link na bio).\n\n#cartaodecredito #fatura #emprestimo #portoalegre",
    "validar_juridico": false,
-   "status": "pendente",
+   "status": "perdido",
    "tentativas": 0,
    "resultado": {},
-   "erro": ""
+   "erro": "passou 6:06:54.823230 do horário sem ser publicado"
   },
   {
    "id": "N068",
