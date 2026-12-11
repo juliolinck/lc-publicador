@@ -3318,6 +3318,25 @@
    "erro": "passou 6:01:11.589739 do horário sem ser publicado"
   },
   {
+   "id": "N069",
+   "titulo": "SPC: 75,9 mi de inadimplentes em novembro",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-11T14:00:00Z",
+   "quando_local": "11/12/2026 11:00",
+   "arquivos": [
+    "midia/N069/01.jpg",
+    "midia/N069/02.jpg",
+    "midia/N069/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "O SPC Brasil registrou 75,93 milhões de pessoas inadimplentes em novembro, 45,13% da população adulta. A dívida média por pessoa ficou em R$ 5.404,94.\n\nOs bancos concentram 66,25% das dívidas em atraso, e esse tipo de débito cresceu 14,54% em um ano. Entre as empresas, a inadimplência subiu 11,54% em 12 meses, com dívida média de R$ 7.070,93.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: ND+, com dados do SPC Brasil (09/12/2026).\n\n#inadimplencia #dividas #bancos #nomesujo #renegociacao #LCAssessoria",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
    "id": "R34",
    "titulo": "O que o banco pode cobrar quando você atrasa",
    "tipo": "reel",
@@ -3328,6 +3347,25 @@
    ],
    "capa": "midia/R34/capa.jpg",
    "legenda": "Atrasou uma parcela? Veja o que o banco pode e o que não pode cobrar. 📄\n\nNo atraso, a multa é de até 2% (CDC, art. 52, §1º) e podem incidir juros de mora previstos no contrato.\nSe houver comissão de permanência, ela não pode ser somada a juros e multa (Súmula 472 do STJ).\n\n💬 Já pagou multa por atraso acima de 2%? Responda SIM ou NÃO SEI.\n👉 Comente CONTRATO que a gente te manda no direct como conferir o boleto atrasado.\n\nLC Assessoria · revisão de contratos bancários · Porto Alegre/RS\nAnálise do seu contrato pelo WhatsApp (link na bio).\n\n#multa #atraso #direitodoconsumidor #portoalegre",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
+   "id": "N070",
+   "titulo": "AL: biometria de golpe não valida empréstimo",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-11T20:00:00Z",
+   "quando_local": "11/12/2026 17:00",
+   "arquivos": [
+    "midia/N070/01.jpg",
+    "midia/N070/02.jpg",
+    "midia/N070/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "Um juiz de Maceió declarou inexistente um empréstimo de R$ 46,4 mil contratado durante o golpe da falsa central, em que o correntista cedeu a biometria facial numa videochamada achando que protegia a conta.\n\nO banco foi condenado a devolver em dobro as parcelas descontadas e a pagar R$ 5 mil por danos morais. Para o juízo, a validação biométrica não comprova a vontade de contratar. A decisão é de primeira instância e cabe recurso.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: ConJur (09/12/2026).\n\n#golpe #fraudebancaria #emprestimo #biometria #direitodoconsumidor #LCAssessoria",
    "validar_juridico": false,
    "status": "pendente",
    "tentativas": 0,
