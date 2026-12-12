@@ -3390,6 +3390,25 @@
    "erro": "passou 6:05:43.141319 do horário sem ser publicado"
   },
   {
+   "id": "N071",
+   "titulo": "Copom mantém Selic em 13,75% em dezembro",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-12T14:00:00Z",
+   "quando_local": "12/12/2026 11:00",
+   "arquivos": [
+    "midia/N071/01.jpg",
+    "midia/N071/02.jpg",
+    "midia/N071/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "O Copom manteve a Selic em 13,75% ao ano na última reunião de 2026, decisão unânime e segunda manutenção seguida. A próxima reunião será só em janeiro.\n\nNa prática, o crédito continua caro. Cartão, cheque especial e empréstimo pessoal costumam cobrar taxas muito acima da Selic, e quem está pagando parcelas deve olhar o CET e a taxa do contrato com atenção.\n\nSe os juros do seu contrato estão acima da média do mercado, isso pode ser revisto.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: IstoÉ (10/12/2026).\n\n#Selic #Copom #juros #dividas #creditopessoal #educacaofinanceira",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
    "id": "R47",
    "titulo": "O banco pode descontar o empréstimo da sua conta salário?",
    "tipo": "reel",
@@ -3401,6 +3420,25 @@
    "capa": "midia/R47/capa.jpg",
    "legenda": "O banco desconta o empréstimo direto da conta onde cai seu salário? Entenda. 🏦\n\nO STJ (Tema 1085) admite o desconto de empréstimo comum na conta que recebe salário quando há autorização sua e enquanto ela valer.\nA autorização pode ser revogada, mas a dívida continua: o passo seguinte é negociar um pagamento que caiba.\n\n💬 Isso acontece com você? Responda SIM ou NÃO.\n👉 Comente CONTRATO que a gente te manda no direct como revogar a autorização.\n\nLC Assessoria · revisão de contratos bancários · Porto Alegre/RS\nAnálise do seu contrato pelo WhatsApp (link na bio).\n\n#contasalario #emprestimo #STJ #portoalegre",
    "validar_juridico": true,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
+   "id": "N072",
+   "titulo": "STJ: foro da agência em ação contra banco",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-12T20:00:00Z",
+   "quando_local": "12/12/2026 17:00",
+   "arquivos": [
+    "midia/N072/01.jpg",
+    "midia/N072/02.jpg",
+    "midia/N072/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "O STJ definiu que a ação de um consumidor contra banco pode tramitar na cidade da agência que consta no contrato. O juiz só pode mandar o processo para outro lugar, por conta própria, se o foro escolhido não tiver ligação com as partes ou com o negócio.\n\nO consumidor mantém o direito de processar o banco na cidade onde mora. Nos contratos feitos só pelo aplicativo, sem agência indicada, vale a sede do banco.\n\nTer a cópia do contrato em mãos faz diferença.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: ConJur (10/12/2026).\n\n#STJ #direitodoconsumidor #contratobancario #revisional #dividas",
+   "validar_juridico": false,
    "status": "pendente",
    "tentativas": 0,
    "resultado": {},

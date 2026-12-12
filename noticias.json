@@ -489,15 +489,29 @@
    "titulo": "AL: biometria de golpe não valida empréstimo",
    "data": "2026-12-09",
    "ao_ar": "11/12/2026 17:00"
+  },
+  {
+   "id": "N071",
+   "url": "https://istoe.com.br/copom-mantem-selic-1375-impactos-credito-dezembro-2026",
+   "titulo": "Copom mantém Selic em 13,75% em dezembro",
+   "data": "2026-12-10",
+   "ao_ar": "12/12/2026 11:00"
+  },
+  {
+   "id": "N072",
+   "url": "https://conjur.com.br/2026-dez-10/foro-de-acao-contra-banco-e-no-local-da-agencia-que-fechou-contrato-decide-stj/",
+   "titulo": "STJ: foro da agência em ação contra banco",
+   "data": "2026-12-10",
+   "ao_ar": "12/12/2026 17:00"
   }
  ],
  "guardadas": [
   {
-   "url": "https://conjur.com.br/2026-dez-10/foro-de-acao-contra-banco-e-no-local-da-agencia-que-fechou-contrato-decide-stj/",
-   "titulo": "STJ: ação contra banco no foro da agência que fechou o contrato",
-   "fonte": "ConJur",
-   "data": "2026-12-10",
-   "resumo": "2ª Seção do STJ, CC 223.400, rel. Min. Nancy Andrighi, unânime: em ação de consumidor sobre Cédula de Crédito Bancário firmada em Salvador, com banco sediado em Osasco e autor em Castanhal (PA), competente vara cível de Salvador (CPC arts. 46, 53, III, a e b; art. 63, §5º; Súmula 33; CDC art. 101, I)."
+   "url": "https://meutudo.com.br/blog/noticias/2026/12/11/votacao-do-desenrola-3-0-e-adiada-novamente-para-14-12-entenda-o-impasse-na-comissao",
+   "titulo": "Desenrola 3.0: votação da MP adiada de novo, agora para 14/12",
+   "fonte": "meutudo",
+   "data": "2026-12-11",
+   "resumo": "Comissão mista adiou para 14/12 a votação da MP 1.393/2026 (prevista para 9/12). Impasse: trecho sobre multas a postos de combustíveis. União pode usar até R$ 15 bi para comprar dívidas de PF com valor original inferior a R$ 10 mil, atraso entre 720 e 1.645 dias (base 25/09/2026), desconto mínimo de 90% na compra. MP deve ser deliberada até 04/03/2027; sem data para início das renegociações."
   }
  ]
 }
