@@ -503,6 +503,20 @@
    "titulo": "STJ: foro da agência em ação contra banco",
    "data": "2026-12-10",
    "ao_ar": "12/12/2026 17:00"
+  },
+  {
+   "id": "N073",
+   "url": "https://www.canalrural.com.br/politica/lula-sanciona-renegociacao-de-dividas-rurais-com-tres-vetos-veja-o-que-muda/",
+   "titulo": "Lei 15.577: renegociação de dívidas rurais sancionada",
+   "data": "2026-12-08",
+   "ao_ar": "13/12/2026 11:00"
+  },
+  {
+   "id": "N074",
+   "url": "https://conjur.com.br/2026-dez-12/pedir-nulidade-de-contrato-valido-condena-por-litigancia-de-ma-fe/",
+   "titulo": "TO: negar assinatura autêntica gera multa por má-fé",
+   "data": "2026-12-12",
+   "ao_ar": "13/12/2026 17:00"
   }
  ],
  "guardadas": [
@@ -512,6 +526,13 @@
    "fonte": "meutudo",
    "data": "2026-12-11",
    "resumo": "Comissão mista adiou para 14/12 a votação da MP 1.393/2026 (prevista para 9/12). Impasse: trecho sobre multas a postos de combustíveis. União pode usar até R$ 15 bi para comprar dívidas de PF com valor original inferior a R$ 10 mil, atraso entre 720 e 1.645 dias (base 25/09/2026), desconto mínimo de 90% na compra. MP deve ser deliberada até 04/03/2027; sem data para início das renegociações."
+  },
+  {
+   "url": "https://atlaspublico.com.br/camara/noticias/comissao-aprova-substitutivo-ao-pl-1413-2026-com-medidas-109293",
+   "titulo": "Comissão de Defesa do Consumidor aprova PL 1413/2026 contra o superendividamento",
+   "fonte": "Agência Câmara (via Atlas Público)",
+   "data": "2026-12-09",
+   "resumo": "Substitutivo ao PL 1413/2026 (e PL 1469/2026) cria o art. 54-H no CDC: bancos e instituições autorizadas pelo BC devem manter políticas de prevenção ao superendividamento e oferecer renegociação antes de cobranças que agravem a situação. Segue para CFT e CCJ, em caráter conclusivo."
   }
  ]
 }
