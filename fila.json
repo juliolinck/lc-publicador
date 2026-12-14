@@ -3564,10 +3564,10 @@
    "capa": "midia/R57/capa.jpg",
    "legenda": "Pagou a dívida e o nome continua negativado? O credor tem prazo. ⏱️\n\nDepois do pagamento integral, cabe ao credor pedir a baixa da negativação em até 5 dias úteis (Súmula 548 do STJ).\nGuarde o comprovante e o termo de quitação. Se não sair, cobre o credor com protocolo e reclame no Procon ou no consumidor.gov.br.\n\n💬 Já esperou mais de 5 dias úteis para o nome sair? Responda SIM ou NÃO.\n👉 Comente NOME que a gente te manda no direct como cobrar a baixa do credor.\n\nLC Assessoria · revisão de contratos bancários · Porto Alegre/RS\nAnálise do seu contrato pelo WhatsApp (link na bio).\n\n#nomesujo #negativacao #direitodoconsumidor #portoalegre",
    "validar_juridico": false,
-   "status": "pendente",
+   "status": "perdido",
    "tentativas": 0,
    "resultado": {},
-   "erro": ""
+   "erro": "passou 6:01:35.637294 do horário sem ser publicado"
   },
   {
    "id": "N076",
