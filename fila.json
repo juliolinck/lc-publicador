@@ -3636,10 +3636,10 @@
    "capa": "midia/R60/capa.jpg",
    "legenda": "Sua empresa está pensando em recuperação judicial? 🏢\n\nRecuperação judicial não é a única saída: muitas empresas resolvem com renegociação e revisão dos contratos bancários.\nA RJ é cara e complexa, e pode ser avaliada quando há muitos credores e risco real à operação.\n\n💬 Sua empresa já considerou a recuperação judicial? Responda SIM ou NÃO.\n👉 Comente EMPRESA que a gente te manda no direct o checklist antes de decidir.\n\nLC Assessoria · revisão de contratos bancários · Porto Alegre/RS\nAnálise do seu contrato pelo WhatsApp (link na bio).\n\n#recuperacaojudicial #empresa #renegociacao #portoalegre",
    "validar_juridico": false,
-   "status": "pendente",
+   "status": "perdido",
    "tentativas": 0,
    "resultado": {},
-   "erro": ""
+   "erro": "passou 6:04:06.006627 do horário sem ser publicado"
   },
   {
    "id": "N078",
