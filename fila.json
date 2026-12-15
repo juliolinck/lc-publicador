@@ -3583,10 +3583,10 @@
    "capa": "",
    "legenda": "Um morador de Goiânia percebeu que pagadores recebiam um alerta de possível golpe ao tentar enviar Pix para a chave do seu CPF. O Juizado Especial Cível condenou a instituição de pagamento a pagar R$ 5 mil por danos morais e a retirar cinco marcações em até 10 dias, sob multa diária de R$ 200.\n\nA instituição alegou ter recebido denúncias de terceiros, mas não apresentou provas. A decisão é de primeira instância.\n\nSe a sua chave ou conta foi marcada ou bloqueada, peça a justificativa por escrito e guarde protocolos e prints.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: Portal 6 (13/12/2026).\n\n#pix #golpe #contabancaria #direitodoconsumidor #bancos #LCAssessoria",
    "validar_juridico": false,
-   "status": "pendente",
+   "status": "perdido",
    "tentativas": 0,
    "resultado": {},
-   "erro": ""
+   "erro": "passou 6:02:32.870790 do horário sem ser publicado"
   },
   {
    "id": "R59",
