@@ -531,15 +531,29 @@
    "titulo": "GO: marcação de golpe no Pix sem prova gera indenização",
    "data": "2026-12-13",
    "ao_ar": "14/12/2026 17:00"
+  },
+  {
+   "id": "N077",
+   "url": "https://expressaorondonia.com.br/mais-da-metade-dos-brasileiros-fecha-o-mes-sem-dinheiro-ou-no-vermelho-diz-pesquisa/",
+   "titulo": "MindMiners: 55% fecham o mês no aperto",
+   "data": "2026-12-15",
+   "ao_ar": "15/12/2026 11:00"
+  },
+  {
+   "id": "N078",
+   "url": "https://ndmais.com.br/economia/negocios/lucro-industria-mercado-selic-juros-endividamento/",
+   "titulo": "Itera: margem de pequenas indústrias cai 56%",
+   "data": "2026-12-14",
+   "ao_ar": "15/12/2026 17:00"
   }
  ],
  "guardadas": [
   {
-   "url": "https://meutudo.com.br/blog/noticias/2026/12/11/votacao-do-desenrola-3-0-e-adiada-novamente-para-14-12-entenda-o-impasse-na-comissao",
-   "titulo": "Desenrola 3.0: votação da MP adiada de novo, agora para 14/12",
-   "fonte": "meutudo",
-   "data": "2026-12-11",
-   "resumo": "Comissão mista adiou para 14/12 a votação da MP 1.393/2026 (prevista para 9/12). Impasse: trecho sobre multas a postos de combustíveis. União pode usar até R$ 15 bi para comprar dívidas de PF com valor original inferior a R$ 10 mil, atraso entre 720 e 1.645 dias (base 25/09/2026), desconto mínimo de 90% na compra. MP deve ser deliberada até 04/03/2027; sem data para início das renegociações."
+   "url": "https://www.jornalcruzeiro.com.br/sorocaba/noticias/2026/12/768463-golpes-com-pix-ameacam-microe-pequenos-empreendedores.html",
+   "titulo": "Golpes com Pix ameaçam micro e pequenos empreendedores",
+   "fonte": "Cruzeiro do Sul",
+   "data": "2026-12-14",
+   "resumo": "Sebrae/Ibre-FGV: 44% dos pequenos negócios sofreram tentativa de crime digital no último ano e quase um terço teve perda; MED 2.0 ampliou prazo de contestação de 30 para 80 dias."
   }
  ]
 }

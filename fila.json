@@ -3606,6 +3606,25 @@
    "erro": "passou 6:03:53.731051 do horário sem ser publicado"
   },
   {
+   "id": "N077",
+   "titulo": "MindMiners: 55% fecham o mês no aperto",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-15T14:00:00Z",
+   "quando_local": "15/12/2026 11:00",
+   "arquivos": [
+    "midia/N077/01.jpg",
+    "midia/N077/02.jpg",
+    "midia/N077/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "Mais da metade dos brasileiros termina o mês sem dinheiro sobrando ou sem conseguir pagar todas as contas, segundo pesquisa da MindMiners divulgada pelo g1. O cartão de crédito aparece como a obrigação mais comum, seguido do empréstimo pessoal.\n\nQuando o orçamento não fecha, o crédito caro costuma cobrir o buraco do mês anterior. Entender a taxa efetiva e o custo total de cada contrato ajuda a decidir o que renegociar primeiro.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: MindMiners, via g1 (15/12/2026).\n\n#endividamento #cartaodecredito #educacaofinanceira #dividas #renegociacao #LCAssessoria",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
    "id": "R60",
    "titulo": "Recuperação judicial é a única saída?",
    "tipo": "reel",
@@ -3616,6 +3635,25 @@
    ],
    "capa": "midia/R60/capa.jpg",
    "legenda": "Sua empresa está pensando em recuperação judicial? 🏢\n\nRecuperação judicial não é a única saída: muitas empresas resolvem com renegociação e revisão dos contratos bancários.\nA RJ é cara e complexa, e pode ser avaliada quando há muitos credores e risco real à operação.\n\n💬 Sua empresa já considerou a recuperação judicial? Responda SIM ou NÃO.\n👉 Comente EMPRESA que a gente te manda no direct o checklist antes de decidir.\n\nLC Assessoria · revisão de contratos bancários · Porto Alegre/RS\nAnálise do seu contrato pelo WhatsApp (link na bio).\n\n#recuperacaojudicial #empresa #renegociacao #portoalegre",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
+   "id": "N078",
+   "titulo": "Itera: margem de pequenas indústrias cai 56%",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-15T20:00:00Z",
+   "quando_local": "15/12/2026 17:00",
+   "arquivos": [
+    "midia/N078/01.jpg",
+    "midia/N078/02.jpg",
+    "midia/N078/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "A margem líquida das indústrias com faturamento de até R$ 30 milhões caiu de 8,62% em 2023 para 3,78% até o terceiro trimestre de 2026, segundo estudo da Itera noticiado pelo ND Mais. Os dados de 2026 ainda são parciais.\n\nCom juros altos, parte relevante do que a empresa produz fica no caminho, em despesas financeiras. Revisar o custo efetivo e as garantias de cada contrato bancário ajuda a separar a dívida que se sustenta da que precisa ser renegociada.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: ND Mais, estudo Itera (14/12/2026).\n\n#pequenasempresas #capitaldegiro #juros #credito #endividamento #LCAssessoria",
    "validar_juridico": false,
    "status": "pendente",
    "tentativas": 0,
