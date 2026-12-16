@@ -3725,10 +3725,10 @@
    "capa": "midia/R64/capa.jpg",
    "legenda": "O banco aumentou seu limite sem você pedir? Isso pode ser uma armadilha. 💳\n\nLimite alto não é renda. Se o banco aumentou o seu sem você pedir, você pode pedir a redução.\nMenos limite significa menos risco de cair no rotativo, um dos créditos mais caros.\n\n💬 Seu limite já foi aumentado sem pedido? Responda SIM ou NÃO.\n👉 Comente CARTÃO que a gente te manda no direct como pedir a redução.\n\nLC Assessoria · revisão de contratos bancários · Porto Alegre/RS\nAnálise do seu contrato pelo WhatsApp (link na bio).\n\n#cartaodecredito #limite #rotativo #portoalegre",
    "validar_juridico": false,
-   "status": "pendente",
+   "status": "perdido",
    "tentativas": 0,
    "resultado": {},
-   "erro": ""
+   "erro": "passou 6:00:27.047072 do horário sem ser publicado"
   },
   {
    "id": "N080",
