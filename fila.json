@@ -3689,10 +3689,10 @@
    "capa": "",
    "legenda": "Hoje às 20h tem live para tirar suas dúvidas sobre cartão de crédito e cheque especial.\nVamos falar de rotativo, parcelamento da fatura, limites de juros e como comparar opções.\nMande sua pergunta na caixinha dos stories e ative o lembrete.\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n#live #cartaodecredito #chequeespecial #juros #dividas #educacaofinanceira",
    "validar_juridico": false,
-   "status": "pendente",
+   "status": "perdido",
    "tentativas": 0,
    "resultado": {},
-   "erro": ""
+   "erro": "passou 6:07:29.840680 do horário sem ser publicado"
   },
   {
    "id": "N079",
