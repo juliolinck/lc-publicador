@@ -3787,10 +3787,10 @@
    "capa": "",
    "legenda": "O Senado aprovou na quarta-feira (16) a medida provisória do Desenrola 3.0, que inclui os MEIs. A União poderá usar até R$ 15 bilhões para comprar dívidas de bancos e outros credores, com desconto mínimo de 90% sobre o valor das carteiras. Como o Senado alterou o texto, ele volta à Câmara.\n\nA regra geral alcança dívidas de valor original inferior a R$ 10 mil que, em 25/09/2026, estavam em atraso há mais de 720 e menos de 1.645 dias. Depois da compra, o devedor poderá quitar à vista ou parcelar, nas condições que o CMN definir.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: Agência Senado (16/12/2026).\n\n#Desenrola #renegociacao #dividas #MEI #nomelimpo #LCAssessoria",
    "validar_juridico": false,
-   "status": "pendente",
+   "status": "perdido",
    "tentativas": 0,
    "resultado": {},
-   "erro": ""
+   "erro": "passou 6:00:46.122893 do horário sem ser publicado"
   },
   {
    "id": "V25",
