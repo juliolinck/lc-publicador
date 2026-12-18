@@ -3846,6 +3846,25 @@
    "erro": "passou 6:07:38.020940 do horário sem ser publicado"
   },
   {
+   "id": "N083",
+   "titulo": "TRU-4: prescrição do consignado conta do último desconto",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-18T14:00:00Z",
+   "quando_local": "18/12/2026 11:00",
+   "arquivos": [
+    "midia/N083/01.jpg",
+    "midia/N083/02.jpg",
+    "midia/N083/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "A Turma Regional de Uniformização dos Juizados Especiais Federais da 4ª Região fixou que, em ações sobre descontos de cartão consignado não contratado, o prazo de prescrição é de cinco anos e começa na data do último desconto, também em relação ao INSS.\n\nNo caso, os descontos vinham desde dezembro de 2015 e a ação foi proposta em fevereiro de 2026. A decisão foi por maioria, orienta os Juizados Federais do RS, SC e PR, e o processo volta à Turma Recursal para novo julgamento.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: TRF4 (15/12/2026).\n\n#consignado #INSS #aposentados #descontoindevido #direitodoconsumidor #LCAssessoria",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
    "id": "R69",
    "titulo": "Cédula de crédito bancário: leia estas 3 cláusulas",
    "tipo": "reel",
@@ -3856,6 +3875,25 @@
    ],
    "capa": "midia/R69/capa.jpg",
    "legenda": "Sua empresa vai assinar uma cédula de crédito bancário? 📑\n\nNa cédula de crédito bancária, três cláusulas pesam mais: vencimento antecipado, encargos de atraso e garantias e avalistas.\nNegocie antes de assinar e, se houver abuso, vale analisar.\n\n💬 Você já leu a cláusula de vencimento antecipado do seu contrato? Responda SIM ou NÃO.\n👉 Comente EMPRESA que a gente te manda no direct o checklist da cédula.\n\nLC Assessoria · revisão de contratos bancários · Porto Alegre/RS\nAnálise do seu contrato pelo WhatsApp (link na bio).\n\n#cedula #pequenasempresas #capitaldegiro #portoalegre",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
+   "id": "N084",
+   "titulo": "Febraban: 5 golpes mais comuns no Natal",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-18T20:00:00Z",
+   "quando_local": "18/12/2026 17:00",
+   "arquivos": [
+    "midia/N084/01.jpg",
+    "midia/N084/02.jpg",
+    "midia/N084/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "A Febraban alertou para os cinco golpes mais comuns nas compras de Natal: falsas vendas, phishing, troca do cartão, maquininha com visor quebrado e golpe do presente, em que o criminoso cobra uma taxa na entrega de um suposto brinde.\n\nA orientação é comprar em lojas conhecidas digitando o endereço no navegador, conferir o valor na tela e o cartão devolvido, digitar a senha pessoalmente e recusar cobranças inesperadas. Se acontecer, comunique o banco imediatamente e guarde protocolos e comprovantes.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: O Tempo (17/12/2026).\n\n#golpe #Natal #cartaodecredito #fraudebancaria #Febraban #LCAssessoria",
    "validar_juridico": false,
    "status": "pendente",
    "tentativas": 0,
