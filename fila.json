@@ -3931,10 +3931,10 @@
    "capa": "",
    "legenda": "O Banco Central publicou a Resolução BCB 603, que disciplina o Pix parcelado, o crédito oferecido no momento de fazer um Pix. As regras valem a partir de 1º de julho de 2027.\n\nA autorização do cliente só produz efeito 24 horas depois, o crédito não pode superar o valor do Pix e o saldo cobrado em fatura não pode entrar no rotativo. Não há teto de juros, e o valor devolvido de um Pix contestado, inclusive pelo MED, vai para quitar o empréstimo.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: O Tempo (17/12/2026).\n\n#Pix #PixParcelado #BancoCentral #credito #direitodoconsumidor #LCAssessoria",
    "validar_juridico": false,
-   "status": "pendente",
+   "status": "perdido",
    "tentativas": 0,
    "resultado": {},
-   "erro": ""
+   "erro": "passou 6:01:56.604459 do horário sem ser publicado"
   },
   {
    "id": "R73",
