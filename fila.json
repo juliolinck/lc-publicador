@@ -3918,6 +3918,25 @@
    "erro": "passou 6:03:46.961150 do horário sem ser publicado"
   },
   {
+   "id": "N085",
+   "titulo": "BC: regras do Pix parcelado valem em julho de 2027",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-19T14:00:00Z",
+   "quando_local": "19/12/2026 11:00",
+   "arquivos": [
+    "midia/N085/01.jpg",
+    "midia/N085/02.jpg",
+    "midia/N085/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "O Banco Central publicou a Resolução BCB 603, que disciplina o Pix parcelado, o crédito oferecido no momento de fazer um Pix. As regras valem a partir de 1º de julho de 2027.\n\nA autorização do cliente só produz efeito 24 horas depois, o crédito não pode superar o valor do Pix e o saldo cobrado em fatura não pode entrar no rotativo. Não há teto de juros, e o valor devolvido de um Pix contestado, inclusive pelo MED, vai para quitar o empréstimo.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: O Tempo (17/12/2026).\n\n#Pix #PixParcelado #BancoCentral #credito #direitodoconsumidor #LCAssessoria",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
    "id": "R73",
    "titulo": "Antecipar o FGTS vale a pena?",
    "tipo": "reel",
@@ -3929,6 +3948,25 @@
    "capa": "midia/R73/capa.jpg",
    "legenda": "Pensando em antecipar o saque-aniversário do FGTS? 💼\n\nA antecipação do saque-aniversário é um empréstimo: bloqueia parte do saldo do FGTS e tem juros.\nEla também pode afetar o que você saca numa demissão. Compare antes de contratar.\n\n💬 Você já antecipou o FGTS? Responda SIM ou NÃO.\n👉 Comente JUROS que a gente te manda no direct o que conferir antes de contratar.\n\nLC Assessoria · revisão de contratos bancários · Porto Alegre/RS\nAnálise do seu contrato pelo WhatsApp (link na bio).\n\n#fgts #saqueaniversario #emprestimo #portoalegre",
    "validar_juridico": true,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
+   "id": "N086",
+   "titulo": "PreservaCred: 15,3 mil empresas em RJ ou falência",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-19T20:00:00Z",
+   "quando_local": "19/12/2026 17:00",
+   "arquivos": [
+    "midia/N086/01.jpg",
+    "midia/N086/02.jpg",
+    "midia/N086/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "Levantamento da PreservaCred, divulgado pelo Estadão, mostra que cerca de 9,2 mil empresas estavam em recuperação judicial e 6,1 mil em falência entre 1º de janeiro e 15 de dezembro de 2026, com mais de R$ 250 bilhões em dívidas.\n\nCaixa, Banco do Brasil e Bradesco são os maiores credores, e juros altos e custo do crédito aparecem em 66% dos processos. Para quem tem empresa, revisar os contratos bancários antes de o caixa apertar faz diferença.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: PreservaCred, via Estadão e Revista Oeste (18/12/2026).\n\n#recuperacaojudicial #empresas #dividasbancarias #credito #pequenasempresas #LCAssessoria\n\nFonte: PreservaCred/Estadão (18/12/2026).",
+   "validar_juridico": false,
    "status": "pendente",
    "tentativas": 0,
    "resultado": {},
