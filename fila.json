@@ -3984,10 +3984,10 @@
    "capa": "midia/R76/capa.jpg",
    "legenda": "Atrasou o financiamento da casa? 🏠\n\nNo financiamento com alienação fiduciária, o imóvel é a garantia do banco.\nCom o atraso vem a notificação pelo cartório e, sem pagamento, o imóvel pode ir a leilão. Agir cedo muda tudo.\n\n💬 Você sabia que o imóvel pode ir a leilão? Responda SABIA ou NÃO SABIA.\n👉 Comente CONTRATO que a gente te manda no direct o que fazer no primeiro atraso.\n\nLC Assessoria · revisão de contratos bancários · Porto Alegre/RS\nAnálise do seu contrato pelo WhatsApp (link na bio).\n\n#financiamentoimobiliario #alienacaofiduciaria #imovel #portoalegre",
    "validar_juridico": true,
-   "status": "pendente",
+   "status": "perdido",
    "tentativas": 0,
    "resultado": {},
-   "erro": ""
+   "erro": "passou 6:00:01.235160 do horário sem ser publicado"
   },
   {
    "id": "R77",
