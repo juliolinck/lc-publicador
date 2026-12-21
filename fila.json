@@ -4062,6 +4062,25 @@
    "erro": "passou 6:05:44.689418 do horário sem ser publicado"
   },
   {
+   "id": "N089",
+   "titulo": "Procon-SP: empréstimo pessoal a 8,71% ao mês",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-21T14:00:00Z",
+   "quando_local": "21/12/2026 11:00",
+   "arquivos": [
+    "midia/N089/01.jpg",
+    "midia/N089/02.jpg",
+    "midia/N089/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "O Procon-SP divulgou a pesquisa mensal de juros: em dezembro, a taxa média do empréstimo pessoal nos seis grandes bancos consultados ficou em 8,71% ao mês (172,47% ao ano). No cheque especial, todos cobram 8% ao mês.\n\nDe um banco para outro, o empréstimo pessoal variou de 6,25% a 9,99% ao mês. Comparar o CET antes de contratar, e conferir a taxa do contrato que você já tem, faz diferença no valor total pago.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: Procon-SP, via Correio da Manhã (16/12/2026).\n\n#jurosbancarios #emprestimopessoal #chequeespecial #dividabancaria #educacaofinanceira #lcassessoria",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
    "id": "R79",
    "titulo": "Veja todas as suas dívidas em bancos de graça",
    "tipo": "reel",
