@@ -622,15 +622,21 @@
    "titulo": "Procon-SP: empréstimo pessoal a 8,71% ao mês",
    "data": "2026-12-16",
    "ao_ar": "21/12/2026 11:00"
+  },
+  {
+   "id": "N090",
+   "url": "https://portalacre.com.br/2026/12/inadimplencia-cresce-pelo-segundo-mes-seguido-e-chega-a-4773-dos-adultos-do-acre/",
+   "titulo": "Serasa: 85,3 mi de inadimplentes em novembro",
+   "data": "2026-12-17",
+   "ao_ar": "22/12/2026 11:00"
+  },
+  {
+   "id": "N091",
+   "url": "https://bpmoney.com.br/economia/inadimplencia-empresas-serasa-outubro-2026/",
+   "titulo": "Serasa: 9,47 mi de empresas inadimplentes",
+   "data": "2026-12-20",
+   "ao_ar": "22/12/2026 17:00"
   }
  ],
- "guardadas": [
-  {
-   "url": "https://www.jornalcruzeiro.com.br/sorocaba/noticias/2026/12/768463-golpes-com-pix-ameacam-microe-pequenos-empreendedores.html",
-   "titulo": "Golpes com Pix ameaçam micro e pequenos empreendedores",
-   "fonte": "Cruzeiro do Sul",
-   "data": "2026-12-14",
-   "resumo": "Sebrae/Ibre-FGV: 44% dos pequenos negócios sofreram tentativa de crime digital no último ano e quase um terço teve perda; MED 2.0 ampliou prazo de contestação de 30 para 80 dias."
-  }
- ]
+ "guardadas": []
 }

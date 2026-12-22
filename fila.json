@@ -4115,6 +4115,25 @@
    "erro": "passou 6:02:02.160033 do horário sem ser publicado"
   },
   {
+   "id": "N090",
+   "titulo": "Serasa: 85,3 mi de inadimplentes em novembro",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-22T14:00:00Z",
+   "quando_local": "22/12/2026 11:00",
+   "arquivos": [
+    "midia/N090/01.jpg",
+    "midia/N090/02.jpg",
+    "midia/N090/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "A Serasa contabilizou 85,3 milhões de pessoas inadimplentes em novembro, o maior número da série histórica e o 22º mês seguido de alta. Em outubro eram 84,6 milhões.\n\nCom os feirões e as propostas de acordo de fim de ano, vale olhar o contrato antes de assinar: taxa, tarifas, seguros e CET dizem se o saldo cobrado está correto.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: Serasa, Mapa da Inadimplência, via Portal Acre (17/12/2026).\n\n#inadimplencia #serasa #dividas #renegociacao #educacaofinanceira #lcassessoria",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
    "id": "R81",
    "titulo": "Compre agora, pague depois: cuidado",
    "tipo": "reel",
@@ -4125,6 +4144,25 @@
    ],
    "capa": "midia/R81/capa.jpg",
    "legenda": "Comprou no compre agora, pague depois? 🛒\n\nCompre agora, pague depois também é crédito, e as parcelas se somam às que você já tem.\nAntes de aceitar, faça a conta do mês inteiro e leia a taxa e o CET.\n\n💬 Você já usou esse tipo de pagamento? Responda SIM ou NÃO.\n👉 Comente CARTÃO que a gente te manda no direct o modelo da conta do mês.\n\nLC Assessoria · revisão de contratos bancários · Porto Alegre/RS\nAnálise do seu contrato pelo WhatsApp (link na bio).\n\n#compreagorapaguedepois #credito #juros #portoalegre",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
+   "id": "N091",
+   "titulo": "Serasa: 9,47 mi de empresas inadimplentes",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-22T20:00:00Z",
+   "quando_local": "22/12/2026 17:00",
+   "arquivos": [
+    "midia/N091/01.jpg",
+    "midia/N091/02.jpg",
+    "midia/N091/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "A Serasa Experian aponta 9,47 milhões de empresas inadimplentes em outubro, alta de 9,5% em relação a outubro de 2025. As dívidas negativadas somam R$ 254,2 bilhões, e as micro e pequenas empresas são 9,02 milhões desse total.\n\nBancos e cartões respondem por 19,4% das dívidas. Para quem tem empresa, revisar taxas, tarifas e garantias dos contratos bancários antes de renegociar ajuda a partir do valor correto.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: Serasa Experian, via BPMoney (20/12/2026).\n\n#inadimplencia #empresas #pequenasempresas #dividasbancarias #credito #lcassessoria",
    "validar_juridico": false,
    "status": "pendente",
    "tentativas": 0,
