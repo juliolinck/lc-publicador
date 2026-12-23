@@ -4187,6 +4187,25 @@
    "erro": "passou 6:07:21.710556 do horário sem ser publicado"
   },
   {
+   "id": "N092",
+   "titulo": "MT: Justiça suspende descontos de cartão consignado do Master",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-23T14:00:00Z",
+   "quando_local": "23/12/2026 11:00",
+   "arquivos": [
+    "midia/N092/01.jpg",
+    "midia/N092/02.jpg",
+    "midia/N092/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "A Justiça de Mato Grosso suspendeu os descontos em folha de cartão de crédito consignado e cartão benefício do Banco Master, a pedido do Estado, depois de 93 reclamações de servidores que dizem ter pedido consignado comum.\n\nSe você tem desconto de RMC ou RCC no contracheque, confira se era isso mesmo que você contratou. A suspensão vale até o STJ julgar o Tema 1.414 ou até nova decisão.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: CBN Cuiabá (22/12/2026).\n\n#cartaoconsignado #consignado #RMC #servidorpublico #direitodoconsumidor #LCAssessoria",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
    "id": "C05",
    "titulo": "Glossário: CET, IOF, capitalização",
    "tipo": "carrossel",
@@ -4204,6 +4223,25 @@
    ],
    "capa": "",
    "legenda": "Não entende as siglas do seu contrato? Arraste. 👉\n\nEntender as palavras do contrato é o primeiro passo para saber se algo está errado.\nCET, IOF, capitalização e comissão de permanência explicados de forma simples.\n\n📌 Salve para ter à mão quando for assinar ou renegociar.\n💬 Qual dessas palavras você não conhecia? Comenta aqui.\n👉 Comente CONTRATO que a gente te manda no direct o glossário completo.\n\nLC Assessoria · revisão de contratos bancários · Porto Alegre/RS\nAnálise do seu contrato pelo WhatsApp (link na bio).\n\n#CET #IOF #contratobancario #portoalegre",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
+   "id": "N093",
+   "titulo": "STJ: banco pode executar ACC de empresa em RJ",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-23T20:00:00Z",
+   "quando_local": "23/12/2026 17:00",
+   "arquivos": [
+    "midia/N093/01.jpg",
+    "midia/N093/02.jpg",
+    "midia/N093/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "A Quarta Turma do STJ decidiu que o banco pode cobrar o adiantamento a contrato de câmbio (ACC) de empresa em recuperação judicial por ação de execução, sem passar pelo pedido de restituição, que fica restrito à falência (REsp 2.117.932).\n\nPara quem tem empresa com dívida bancária, o ponto é conhecer cada contrato antes de decidir o caminho: alguns créditos ficam fora do plano, e os avalistas podem ser cobrados.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: STJ (18/12/2026).\n\n#recuperacaojudicial #STJ #empresas #dividabancaria #credito #LCAssessoria",
    "validar_juridico": false,
    "status": "pendente",
    "tentativas": 0,

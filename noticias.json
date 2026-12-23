@@ -636,7 +636,43 @@
    "titulo": "Serasa: 9,47 mi de empresas inadimplentes",
    "data": "2026-12-20",
    "ao_ar": "22/12/2026 17:00"
+  },
+  {
+   "id": "N092",
+   "url": "https://www.cbncuiaba.com.br/2026/12/22/justica-suspende-descontos-do-banco-master-nos-salarios-de-servidores-de-mt/",
+   "titulo": "MT: Justiça suspende descontos de cartão consignado do Master",
+   "data": "2026-12-22",
+   "ao_ar": "23/12/2026 11:00"
+  },
+  {
+   "id": "N093",
+   "url": "https://www.lex.com.br/credito-de-adiantamento-a-contrato-de-cambio-pode-ser-cobrado-em-execucao-contra-empresa-em-recuperacao-judicial/",
+   "titulo": "STJ: banco pode executar ACC de empresa em RJ",
+   "data": "2026-12-18",
+   "ao_ar": "23/12/2026 17:00"
   }
  ],
- "guardadas": []
+ "guardadas": [
+  {
+   "url": "https://www.dgabc.com.br/Noticia/4375834/gigante-do-varejo-apresenta-plano-para-renegociar-rs-17-3-bilhoes-em-dividas",
+   "titulo": "Casas Bahia apresenta plano de RJ para R$ 17,3 bi em dívidas",
+   "fonte": "Diário do Grande ABC",
+   "data": "2026-12-22",
+   "resumo": "Plano protocolado em 21/12 na 2ª Vara de Falências e RJ de SP: até 80% de desconto para alguns credores; micro e pequenas empresas credoras recebem até R$ 80 mil à vista ou 80% de desconto com carência de 23 meses; bancos podem receber títulos conversíveis."
+  },
+  {
+   "url": "https://terrabrasilnoticias.com/2026/12/rotativo-do-cartao-teve-juro-medio-de-1519-em-outubro/",
+   "titulo": "Rotativo do cartão teve juro médio de 15,19% ao mês em outubro",
+   "fonte": "Terra Brasil Notícias (dados do Banco Central)",
+   "data": "2026-12-22",
+   "resumo": "Série SGS 25477 do BC: rotativo a 15,19% ao mês em outubro de 2026; cheque especial a 7,42% ao mês (teto de 8% ao mês para PF e MEI); limite de encargos do rotativo ao valor original da dívida desde 3/1/2024."
+  },
+  {
+   "url": "https://letsmoney.com.br/credito/desenrola-3-0-sancao-camara-rejeita-emendas-senado/",
+   "titulo": "Desenrola 3.0: Câmara rejeita emendas do Senado e texto vai à sanção",
+   "fonte": "Let's Money",
+   "data": "2026-12-18",
+   "resumo": "MP 1393/26: União compra dívidas de PF e MEI com deságio mínimo de 90%, carteiras com 2 a 4,5 anos de atraso, custo máximo de R$ 15 bi, leilão reverso previsto para janeiro de 2027. Atenção: fatos próximos já usados (Câmara 15/12 e Senado 16/12); só usar se houver sanção."
+  }
+ ]
 }
