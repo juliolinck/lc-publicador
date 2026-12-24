@@ -4286,10 +4286,10 @@
    "capa": "",
    "legenda": "Em 31/12 as agências bancárias não abrem ao público, mas o dia continua útil. Boleto ou parcela que vence nessa data deve ser pago no próprio dia, pelo aplicativo, internet banking ou Pix.\n\nO que vence no feriado de 1º de janeiro pode ser pago na segunda-feira, 4/1, sem juros de mora, como prevê a Lei 7.089/1983. Contas de água, luz e telefone que vencem em 31/12 também podem ficar para o dia útil seguinte.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: Jornal do Brasil (23/12/2026).\n\n#bancos #boleto #financiamento #juros #anonovo #LCAssessoria",
    "validar_juridico": false,
-   "status": "pendente",
+   "status": "perdido",
    "tentativas": 0,
    "resultado": {},
-   "erro": ""
+   "erro": "passou 6:01:48.701542 do horário sem ser publicado"
   },
   {
    "id": "R17",
