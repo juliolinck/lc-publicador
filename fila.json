@@ -4417,6 +4417,25 @@
    "erro": "passou 6:06:40.715564 do horário sem ser publicado"
   },
   {
+   "id": "N098",
+   "titulo": "INSS e Crefisa: acordo sobre pagamento de benefícios",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-26T14:00:00Z",
+   "quando_local": "26/12/2026 11:00",
+   "arquivos": [
+    "midia/N098/01.jpg",
+    "midia/N098/02.jpg",
+    "midia/N098/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "A Crefisa assinou em 4/12 um termo de compromisso com o INSS. O acordo prevê o pagamento integral dos benefícios, o fim da antecipação de benefícios e medidas contra a venda casada. Desde agosto de 2025, parte dos contratos da financeira com o instituto estava suspensa.\n\nAposentados e pensionistas não são obrigados a abrir conta-corrente nem a contratar empréstimo para receber o benefício. Vale conferir o extrato e cada desconto: o que não foi contratado pode ser contestado.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: Economic News Brasil (23/12/2026).\n\n#INSS #aposentados #consignado #vendacasada #direitodoconsumidor #dividabancaria",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
    "id": "R39",
    "titulo": "Não tem cópia do contrato? Peça",
    "tipo": "reel",
@@ -4427,6 +4446,25 @@
    ],
    "capa": "midia/R39/capa.jpg",
    "legenda": "Não tem a cópia do seu contrato bancário? 📄\n\nVocê tem direito à cópia do seu contrato bancário. Peça por escrito, pelo aplicativo, SAC ou agência, e guarde o protocolo.\nSem o contrato, ninguém consegue analisar juros, tarifas e seguros.\n\n💬 Você tem a cópia do seu contrato? Responda SIM ou NÃO.\n👉 Comente CONTRATO que a gente te manda no direct o modelo de pedido.\n\nLC Assessoria · revisão de contratos bancários · Porto Alegre/RS\nAnálise do seu contrato pelo WhatsApp (link na bio).\n\n#contratobancario #direitodoconsumidor #revisional #portoalegre",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
+   "id": "N099",
+   "titulo": "CMN: regras da renegociação de dívidas rurais",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-26T20:00:00Z",
+   "quando_local": "26/12/2026 17:00",
+   "arquivos": [
+    "midia/N099/01.jpg",
+    "midia/N099/02.jpg",
+    "midia/N099/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "O Conselho Monetário Nacional regulamentou, em 17/12, a renegociação de dívidas rurais prevista na Lei 15.577/2026. Produtores e cooperativas com perdas em pelo menos duas safras entre 2019 e 2025 podem contratar as novas linhas até 16/04/2027, com prazo de até 8 anos (10 nos casos excepcionais) e até 2 anos de carência.\n\nEntram operações de custeio em atraso desde 2021, parcelas de investimento e capital de giro. Antes de assinar, vale comparar taxa, garantias e custo total com o contrato que você já tem.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: Douranews, com informações do Notícias Agrícolas (21/12/2026).\n\n#dividarural #agronegocio #renegociacao #produtorrural #creditorural #CMN",
    "validar_juridico": false,
    "status": "pendente",
    "tentativas": 0,

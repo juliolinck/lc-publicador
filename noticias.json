@@ -678,29 +678,36 @@
    "titulo": "Tio Jorge: recuperação judicial com R$ 961,6 mi",
    "data": "2026-12-23",
    "ao_ar": "25/12/2026 17:00"
+  },
+  {
+   "id": "N098",
+   "url": "https://economicnewsbrasil.com.br/2026/12/23/contratos-crefisa-inss/",
+   "titulo": "INSS e Crefisa: acordo sobre pagamento de benefícios",
+   "data": "2026-12-23",
+   "ao_ar": "26/12/2026 11:00"
+  },
+  {
+   "id": "N099",
+   "url": "https://www.douranews.com.br/brasil/2026/12/21/dividas-agricolas-podem-ser-renegociadas-ate-abril-de-2027.html",
+   "titulo": "CMN: regras da renegociação de dívidas rurais",
+   "data": "2026-12-21",
+   "ao_ar": "26/12/2026 17:00"
   }
  ],
  "guardadas": [
-  {
-   "url": "https://terrabrasilnoticias.com/2026/12/rotativo-do-cartao-teve-juro-medio-de-1519-em-outubro/",
-   "titulo": "Rotativo do cartão teve juro médio de 15,19% ao mês em outubro",
-   "fonte": "Terra Brasil Notícias (dados do Banco Central)",
-   "data": "2026-12-22",
-   "resumo": "Série SGS 25477 do BC: rotativo a 15,19% ao mês em outubro de 2026; cheque especial a 7,42% ao mês (teto de 8% ao mês para PF e MEI); limite de encargos do rotativo ao valor original da dívida desde 3/1/2024."
-  },
-  {
-   "url": "https://letsmoney.com.br/credito/desenrola-3-0-sancao-camara-rejeita-emendas-senado/",
-   "titulo": "Desenrola 3.0: Câmara rejeita emendas do Senado e texto vai à sanção",
-   "fonte": "Let's Money",
-   "data": "2026-12-18",
-   "resumo": "MP 1393/26: União compra dívidas de PF e MEI com deságio mínimo de 90%, carteiras com 2 a 4,5 anos de atraso, custo máximo de R$ 15 bi, leilão reverso previsto para janeiro de 2027. Atenção: fatos próximos já usados (Câmara 15/12 e Senado 16/12); só usar se houver sanção."
-  },
   {
    "url": "https://www.opovo.com.br/noticias/economia/2026/12/23/grupo-santa-fe-de-graos-e-pecuaria-de-corte-pede-recuperacao-judicial.html",
    "titulo": "Grupo Santa Fé, de grãos e pecuária, pede recuperação judicial",
    "fonte": "Agência Estado / O Povo",
    "data": "2026-12-23",
    "resumo": "Grupo agropecuário de Goiás pediu RJ em 9/12 após recuperação extrajudicial de R$ 191,2 mi concluída em 2025; Justiça ainda não autorizou o processamento e pediu documentos (lista de credores, garantias sobre safras)."
+  },
+  {
+   "url": "https://mercadohoje.uai.com.br/2026/12/24/golpe-do-pix",
+   "titulo": "Golpe do Pix: de cada R$ 100 em fraudes, cerca de R$ 13 voltaram às vítimas",
+   "fonte": "Mercado Hoje (dados do Banco Central)",
+   "data": "2026-12-24",
+   "resumo": "Dados do BC até outubro de 2026: cerca de R$ 13 de cada R$ 100 em fraudes reconhecidas no Pix voltaram às vítimas; 31,7 milhões de transações contestadas de janeiro a outubro, mais que o dobro do ano anterior; prazo de 80 dias para contestar. Atenção: a agenda do BC para 2027 (indicador de fraude) já foi usada em N044; só usar com foco no dado de devolução."
   }
  ]
 }
