@@ -4489,6 +4489,25 @@
    "erro": "passou 6:01:45.587376 do horário sem ser publicado"
   },
   {
+   "id": "N100",
+   "titulo": "STJ: banco responde por golpe da falsa central",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-27T14:00:00Z",
+   "quando_local": "27/12/2026 11:00",
+   "arquivos": [
+    "midia/N100/01.jpg",
+    "midia/N100/02.jpg",
+    "midia/N100/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "A 3ª Turma do STJ decidiu que o banco responde pelo golpe da falsa central de atendimento quando valida transações que fogem do perfil do cliente. No caso, uma idosa fez três operações no mesmo dia, somando R$ 84 mil; o banco tinha devolvido apenas R$ 21 mil.\n\nPara o tribunal, o estorno parcial já indicava irregularidade, e a participação da vítima não afasta a falha do sistema de segurança do banco.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: Consultor Jurídico (23/12/2026).\n\n#golpe #falsacentral #STJ #direitodoconsumidor #bancos #fraudebancaria",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
    "id": "R41",
    "titulo": "Monte a lista das suas dívidas em 10 minutos",
    "tipo": "reel",
@@ -4499,6 +4518,25 @@
    ],
    "capa": "midia/R41/capa.jpg",
    "legenda": "Não sabe direito quanto deve? Dá para resolver em 10 minutos. 📋\n\nCredor, saldo, parcela, juros e atraso: com esses cinco dados de cada dívida você sabe exatamente onde está.\nO app do banco, a fatura, o contrato e o Registrato do Banco Central mostram quase tudo.\n\n💬 Você já sabe o total das suas dívidas? Responda SIM ou NÃO.\n👉 Comente CONTRATO que a gente te manda no direct o modelo da lista para preencher.\n\nLC Assessoria · revisão de contratos bancários · Porto Alegre/RS\nAnálise do seu contrato pelo WhatsApp (link na bio).\n\n#dividas #organizacaofinanceira #registrato #portoalegre",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
+   "id": "N101",
+   "titulo": "BC: limite de R$ 7 mil para valores recebidos à noite",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-27T20:00:00Z",
+   "quando_local": "27/12/2026 17:00",
+   "arquivos": [
+    "midia/N101/01.jpg",
+    "midia/N101/02.jpg",
+    "midia/N101/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "O Banco Central publicou a Resolução BCB 639, que limita o uso do dinheiro recebido entre 20h e 6h, nos fins de semana e nos feriados: até R$ 7 mil para pessoas físicas e MEIs e até R$ 30 mil para empresas. O que passar disso fica liberado a partir das 6h do dia útil seguinte.\n\nA regra é obrigatória a partir de 1º de março de 2027. Até lá, os bancos devem avisar os clientes, e quem precisar de limite maior pode pedir, sujeito a análise de risco.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: SBT News, com informações da Exame (21/12/2026).\n\n#BancoCentral #Pix #MEI #pequenasempresas #fraudebancaria #seudinheiro",
    "validar_juridico": false,
    "status": "pendente",
    "tentativas": 0,
