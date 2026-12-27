@@ -4466,10 +4466,10 @@
    "capa": "",
    "legenda": "O Conselho Monetário Nacional regulamentou, em 17/12, a renegociação de dívidas rurais prevista na Lei 15.577/2026. Produtores e cooperativas com perdas em pelo menos duas safras entre 2019 e 2025 podem contratar as novas linhas até 16/04/2027, com prazo de até 8 anos (10 nos casos excepcionais) e até 2 anos de carência.\n\nEntram operações de custeio em atraso desde 2021, parcelas de investimento e capital de giro. Antes de assinar, vale comparar taxa, garantias e custo total com o contrato que você já tem.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: Douranews, com informações do Notícias Agrícolas (21/12/2026).\n\n#dividarural #agronegocio #renegociacao #produtorrural #creditorural #CMN",
    "validar_juridico": false,
-   "status": "pendente",
+   "status": "perdido",
    "tentativas": 0,
    "resultado": {},
-   "erro": ""
+   "erro": "passou 6:06:01.046834 do horário sem ser publicado"
   },
   {
    "id": "R10",
