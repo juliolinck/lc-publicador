@@ -4519,10 +4519,10 @@
    "capa": "midia/R41/capa.jpg",
    "legenda": "Não sabe direito quanto deve? Dá para resolver em 10 minutos. 📋\n\nCredor, saldo, parcela, juros e atraso: com esses cinco dados de cada dívida você sabe exatamente onde está.\nO app do banco, a fatura, o contrato e o Registrato do Banco Central mostram quase tudo.\n\n💬 Você já sabe o total das suas dívidas? Responda SIM ou NÃO.\n👉 Comente CONTRATO que a gente te manda no direct o modelo da lista para preencher.\n\nLC Assessoria · revisão de contratos bancários · Porto Alegre/RS\nAnálise do seu contrato pelo WhatsApp (link na bio).\n\n#dividas #organizacaofinanceira #registrato #portoalegre",
    "validar_juridico": false,
-   "status": "pendente",
+   "status": "perdido",
    "tentativas": 0,
    "resultado": {},
-   "erro": ""
+   "erro": "passou 6:04:15.691130 do horário sem ser publicado"
   },
   {
    "id": "N101",
