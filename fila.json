@@ -4538,10 +4538,10 @@
    "capa": "",
    "legenda": "O Banco Central publicou a Resolução BCB 639, que limita o uso do dinheiro recebido entre 20h e 6h, nos fins de semana e nos feriados: até R$ 7 mil para pessoas físicas e MEIs e até R$ 30 mil para empresas. O que passar disso fica liberado a partir das 6h do dia útil seguinte.\n\nA regra é obrigatória a partir de 1º de março de 2027. Até lá, os bancos devem avisar os clientes, e quem precisar de limite maior pode pedir, sujeito a análise de risco.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: SBT News, com informações da Exame (21/12/2026).\n\n#BancoCentral #Pix #MEI #pequenasempresas #fraudebancaria #seudinheiro",
    "validar_juridico": false,
-   "status": "pendente",
+   "status": "perdido",
    "tentativas": 0,
    "resultado": {},
-   "erro": ""
+   "erro": "passou 6:04:16.817440 do horário sem ser publicado"
   },
   {
    "id": "V06",
