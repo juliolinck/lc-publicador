@@ -4610,10 +4610,10 @@
    "capa": "",
    "legenda": "As instituições de pagamento, as chamadas fintechs de pagamento, enviaram 218.336 alertas de operações suspeitas ao Coaf entre janeiro e novembro de 2026. Em 2022 foram 36.221, uma alta de 503%. Nos bancos, o aumento no mesmo período foi de 79%.\n\nO alerta não significa crime. Ele aponta movimentação fora do padrão, e o Coaf decide se há indícios para encaminhar às autoridades.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: Revista Fórum, com dados do Coaf (27/12/2026).\n\n#fintech #golpe #fraudebancaria #Pix #seudinheiro #BancoCentral",
    "validar_juridico": false,
-   "status": "pendente",
+   "status": "perdido",
    "tentativas": 0,
    "resultado": {},
-   "erro": ""
+   "erro": "passou 6:02:37.975794 do horário sem ser publicado"
   },
   {
    "id": "R12",
