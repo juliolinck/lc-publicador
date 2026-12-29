@@ -4633,6 +4633,25 @@
    "erro": "passou 6:03:49.988517 do horário sem ser publicado"
   },
   {
+   "id": "N104",
+   "titulo": "BC: inadimplência recorde de 5,2% em novembro",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-29T14:00:00Z",
+   "quando_local": "29/12/2026 11:00",
+   "arquivos": [
+    "midia/N104/01.jpg",
+    "midia/N104/02.jpg",
+    "midia/N104/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "O Banco Central divulgou que a inadimplência do crédito chegou a 5,2% em novembro, o maior patamar desde 2011. No crédito livre das famílias, os atrasos chegaram a 8,4% e o juro médio, a 63,9% ao ano.\n\nCom juros nesse nível, a dívida cresce rápido. Antes de fechar um acordo, vale comparar a taxa do seu contrato com a média do Banco Central para a mesma modalidade.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: BPMoney, com dados do Banco Central (28/12/2026).\n\n#inadimplencia #juros #BancoCentral #dividas #credito #seudinheiro",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
    "id": "C17",
    "titulo": "Cobrança abusiva: o que fazer",
    "tipo": "carrossel",
@@ -4651,6 +4670,25 @@
    "capa": "",
    "legenda": "Está sendo cobrado de forma constrangedora? Arraste e veja o que fazer. 👉\n\nCobrar é direito do credor. Constranger, ameaçar e expor não é.\nGuarde provas e use os canais certos para reclamar.\n\n📤 Mande para quem está passando por isso.\n💬 Você já passou por cobrança abusiva? Responda SIM ou NÃO.\n👉 Comente CONTRATO que a gente te manda no direct onde reclamar.\n\nLC Assessoria · revisão de contratos bancários · Porto Alegre/RS\nAnálise do seu contrato pelo WhatsApp (link na bio).\n\n#cobrancaabusiva #direitodoconsumidor #dividas #portoalegre",
    "validar_juridico": true,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
+   "id": "N105",
+   "titulo": "TJMT libera cobrança de R$ 26,5 mi do BB em crédito rural",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-29T20:00:00Z",
+   "quando_local": "29/12/2026 17:00",
+   "arquivos": [
+    "midia/N105/01.jpg",
+    "midia/N105/02.jpg",
+    "midia/N105/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "Uma desembargadora do TJMT atendeu recurso do Banco do Brasil e suspendeu, de forma provisória, a liminar que adiava por 120 dias a cobrança de R$ 26,58 milhões em operações de custeio agrícola de produtoras de Sorriso (MT).\n\nPara a relatora, o laudo não individualizou as perdas das lavouras e não houve informação sobre o destino da safra de milho já colhida. Na prorrogação de dívida rural, a prova da perda é o ponto central.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: VG Notícias (28/12/2026).\n\n#creditorural #agronegocio #dividarural #produtorrural #bancos #renegociacao",
+   "validar_juridico": false,
    "status": "pendente",
    "tentativas": 0,
    "resultado": {},
