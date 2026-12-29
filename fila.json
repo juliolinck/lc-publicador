@@ -4627,10 +4627,10 @@
    "capa": "midia/R12/capa.jpg",
    "legenda": "Já pagou juros de cheque especial este mês? 💸\n\nPara pessoa física, o cheque especial tem um teto mensal de juros definido pelo Conselho Monetário Nacional. Mesmo assim, é um crédito caro.\nSe você usa todo mês, vale trocar por uma linha mais barata.\n\n💬 Você sabe quanto paga de juros no cheque especial? Responda SEI ou NÃO SEI.\n👉 Comente JUROS que a gente te manda no direct o material.\n\nLC Assessoria · revisão de contratos bancários · Porto Alegre/RS\nAnálise do seu contrato pelo WhatsApp (link na bio).\n\n#chequeespecial #juros #financaspessoais #portoalegre",
    "validar_juridico": true,
-   "status": "pendente",
+   "status": "perdido",
    "tentativas": 0,
    "resultado": {},
-   "erro": ""
+   "erro": "passou 6:03:49.988517 do horário sem ser publicado"
   },
   {
    "id": "C17",
