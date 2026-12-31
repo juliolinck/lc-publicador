@@ -741,15 +741,29 @@
    "titulo": "Santa Fé (GO): RJ após acordo extrajudicial",
    "data": "2026-12-23",
    "ao_ar": "30/12/2026 11:00"
+  },
+  {
+   "id": "N107",
+   "url": "https://mercadohoje.uai.com.br/2026/12/24/golpe-do-pix",
+   "titulo": "Golpe do Pix: R$ 13 de cada R$ 100 voltaram",
+   "data": "2026-12-24",
+   "ao_ar": "31/12/2026 11:00"
+  },
+  {
+   "id": "N108",
+   "url": "https://infomoney.com.br/economia/pesquisa-febraban-desaceleracao-credito-2026-2027",
+   "titulo": "Febraban: crédito mais lento e calote maior em 2027",
+   "data": "2026-12-28",
+   "ao_ar": "31/12/2026 17:00"
   }
  ],
  "guardadas": [
   {
-   "url": "https://mercadohoje.uai.com.br/2026/12/24/golpe-do-pix",
-   "titulo": "Golpe do Pix: de cada R$ 100 em fraudes, cerca de R$ 13 voltaram às vítimas",
-   "fonte": "Mercado Hoje (dados do Banco Central)",
-   "data": "2026-12-24",
-   "resumo": "Dados do BC até outubro de 2026: cerca de R$ 13 de cada R$ 100 em fraudes reconhecidas no Pix voltaram às vítimas; 31,7 milhões de transações contestadas de janeiro a outubro, mais que o dobro do ano anterior; prazo de 80 dias para contestar. Atenção: a agenda do BC para 2027 (indicador de fraude) já foi usada em N044; só usar com foco no dado de devolução."
+   "url": "https://www.tribunadosertao.com.br/geral/2026/12/28/1054354-juro-do-rotativo-do-cartao-sobe-para-4524-ao-ano-em-novembro-mostra-bc",
+   "titulo": "BC: juro do rotativo do cartão sobe para 452,4% ao ano em novembro",
+   "fonte": "Tribuna do Sertão (dados do Banco Central)",
+   "data": "2026-12-28",
+   "resumo": "Rotativo do cartão a 452,4% ao ano em novembro (446% em outubro); parcelado 190% (194,7%); taxa média do cartão 100,5% (100,4%). Atenção: mesma divulgação do BC usada em N104 (inadimplência de 5,2%); só usar com foco nos juros do cartão."
   }
  ]
 }

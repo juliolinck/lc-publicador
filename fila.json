@@ -4765,6 +4765,25 @@
    "erro": "passou 6:05:30.569496 do horário sem ser publicado"
   },
   {
+   "id": "N107",
+   "titulo": "Golpe do Pix: R$ 13 de cada R$ 100 voltaram",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-31T14:00:00Z",
+   "quando_local": "31/12/2026 11:00",
+   "arquivos": [
+    "midia/N107/01.jpg",
+    "midia/N107/02.jpg",
+    "midia/N107/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "De janeiro a outubro de 2026, cerca de R$ 13 de cada R$ 100 em fraudes reconhecidas no Pix voltaram às vítimas pelo MED, segundo levantamento com dados do Banco Central. Foram 31,7 milhões de Pix contestados no período.\n\nSe acontecer com você, avise o banco imediatamente e guarde comprovantes, protocolos e prints. Transações muito fora do seu padrão de uso podem indicar falha de segurança do banco.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: Mercado Hoje, com dados do Banco Central (24/12/2026).\n\n#Pix #golpe #fraudebancaria #BancoCentral #direitodoconsumidor #LCAssessoria",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
    "id": "R46",
    "titulo": "Qual dívida pagar primeiro?",
    "tipo": "reel",
@@ -4775,6 +4794,25 @@
    ],
    "capa": "midia/R46/capa.jpg",
    "legenda": "Qual conta pagar primeiro quando falta dinheiro? 📋\n\nQuando o dinheiro não dá para tudo, a ordem importa: contas essenciais, depois dívidas com garantia (casa e carro), depois as de juros mais altos.\nO resto se negocia com parcela que caiba no orçamento.\n\n💬 Qual conta você paga primeiro hoje? Comenta aqui.\n👉 Comente CONTRATO que a gente te manda no direct a planilha para organizar.\n\nLC Assessoria · revisão de contratos bancários · Porto Alegre/RS\nAnálise do seu contrato pelo WhatsApp (link na bio).\n\n#dividas #organizacaofinanceira #orcamento #portoalegre",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
+   "id": "N108",
+   "titulo": "Febraban: crédito mais lento e calote maior em 2027",
+   "tipo": "carrossel",
+   "quando_utc": "2026-12-31T20:00:00Z",
+   "quando_local": "31/12/2026 17:00",
+   "arquivos": [
+    "midia/N108/01.jpg",
+    "midia/N108/02.jpg",
+    "midia/N108/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "Os bancos estão mais cautelosos para 2027. Na pesquisa da Febraban divulgada em 28/12, com 18 instituições, a previsão de alta do crédito total caiu para 6,9%, e a inadimplência esperada na carteira livre subiu para 6,5%. Para as empresas, o crédito livre deve crescer só 1,7% em 2026.\n\nCom crédito mais seletivo, renovar ou renegociar exige preparo. Conhecer taxa, CET, tarifas e garantias de cada contrato é o ponto de partida.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: InfoMoney, com dados da Febraban (28/12/2026).\n\n#credito #empresas #inadimplencia #Febraban #capitaldegiro #LCAssessoria",
    "validar_juridico": false,
    "status": "pendente",
    "tentativas": 0,
