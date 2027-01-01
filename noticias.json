@@ -755,15 +755,29 @@
    "titulo": "Febraban: crédito mais lento e calote maior em 2027",
    "data": "2026-12-28",
    "ao_ar": "31/12/2026 17:00"
+  },
+  {
+   "id": "N109",
+   "url": "https://www.cnnbrasil.com.br/economia/juro-medio-do-rotativo-do-cartao-de-credito-sobe-a-4524-ao-ano-em-novembro-mostra-bc/",
+   "titulo": "BC: rotativo do cartão a 452,4% ao ano em novembro",
+   "data": "2026-12-28",
+   "ao_ar": "01/01/2027 11:00"
+  },
+  {
+   "id": "N110",
+   "url": "https://www.midiajur.com.br/justica/bradesco-vai-pagar-r-19-mil-a-cliente-vitima-do-golpe-da-falsa-central-em-mt/90533",
+   "titulo": "Cuiabá: Bradesco condenado por golpe da falsa central",
+   "data": "2026-12-31",
+   "ao_ar": "01/01/2027 17:00"
   }
  ],
  "guardadas": [
   {
-   "url": "https://www.tribunadosertao.com.br/geral/2026/12/28/1054354-juro-do-rotativo-do-cartao-sobe-para-4524-ao-ano-em-novembro-mostra-bc",
-   "titulo": "BC: juro do rotativo do cartão sobe para 452,4% ao ano em novembro",
-   "fonte": "Tribuna do Sertão (dados do Banco Central)",
-   "data": "2026-12-28",
-   "resumo": "Rotativo do cartão a 452,4% ao ano em novembro (446% em outubro); parcelado 190% (194,7%); taxa média do cartão 100,5% (100,4%). Atenção: mesma divulgação do BC usada em N104 (inadimplência de 5,2%); só usar com foco nos juros do cartão."
+   "url": "https://istoedinheiro.com.br/credito-para-empresas-2027-juros-banco-central",
+   "titulo": "BC reduz para 5,7% a projeção de alta do crédito para empresas em 2027",
+   "fonte": "IstoÉ Dinheiro (Relatório de Política Monetária do BC)",
+   "data": "2026-12-30",
+   "resumo": "RPM de 17/12: crédito a empresas 2026 de 8,2% para 5,8%; 2027 de 7,7% para 5,7%; sistema 2027 de 8,8% para 7,1%; crédito livre a empresas 1,5% (2026) e 4% (2027). Atenção: fato próximo de N108 (Febraban) e divulgado pelo BC em 17/12."
   }
  ]
 }

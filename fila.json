@@ -4837,6 +4837,25 @@
    "erro": "passou 6:01:06.933788 do horário sem ser publicado"
   },
   {
+   "id": "N109",
+   "titulo": "BC: rotativo do cartão a 452,4% ao ano em novembro",
+   "tipo": "carrossel",
+   "quando_utc": "2027-01-01T14:00:00Z",
+   "quando_local": "01/01/2027 11:00",
+   "arquivos": [
+    "midia/N109/01.jpg",
+    "midia/N109/02.jpg",
+    "midia/N109/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "O juro médio do rotativo do cartão de crédito chegou a 452,4% ao ano em novembro, ante 446,0% em outubro, segundo dados do Banco Central. No parcelado da fatura, a taxa média ficou em 190,0% ao ano.\n\nQuem paga só o mínimo entra no rotativo. Desde janeiro de 2024, os juros e encargos do rotativo e do parcelado não podem ultrapassar 100% do valor original da dívida. Guarde as faturas e confira os encargos cobrados.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: CNN Brasil (Estadão Conteúdo), com dados do Banco Central (28/12/2026).\n\n#cartaodecredito #rotativo #juros #BancoCentral #dividas #LCAssessoria\n\nFonte: CNN Brasil / Estadão Conteúdo (28/12/2026).",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
    "id": "C18",
    "titulo": "Nome negativado: quanto tempo fica",
    "tipo": "carrossel",
@@ -4855,6 +4874,25 @@
    "capa": "",
    "legenda": "Seu nome está negativado? Arraste e veja os prazos que o credor precisa cumprir. 👉\n\nNegativação tem regras e prazos, e você pode conferir se estão sendo cumpridos.\nAviso prévio, retirada em cinco dias úteis após pagar e limite de tempo no cadastro.\n\n📌 Salve para consultar quando precisar.\n💬 Você sabe há quanto tempo seu nome está negativado? Responda SEI ou NÃO SEI.\n👉 Comente NOME que a gente te manda no direct como consultar seu CPF de graça.\n\nLC Assessoria · revisão de contratos bancários · Porto Alegre/RS\nAnálise do seu contrato pelo WhatsApp (link na bio).\n\n#nomesujo #negativacao #direitodoconsumidor #portoalegre",
    "validar_juridico": true,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
+   "id": "N110",
+   "titulo": "Cuiabá: Bradesco condenado por golpe da falsa central",
+   "tipo": "carrossel",
+   "quando_utc": "2027-01-01T20:00:00Z",
+   "quando_local": "01/01/2027 17:00",
+   "arquivos": [
+    "midia/N110/01.jpg",
+    "midia/N110/02.jpg",
+    "midia/N110/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "A 7ª Vara Cível de Cuiabá (MT) anulou um empréstimo de R$ 8 mil contratado durante um golpe da falsa central e condenou o banco a pagar R$ 9 mil por danos materiais e R$ 10 mil por danos morais. Para o juiz, o sistema de segurança não identificou uma movimentação fora do padrão do cliente. A decisão é de primeira instância e cabe recurso.\n\nSe acontecer com você, comunique o banco imediatamente, registre o protocolo e guarde prints, extratos e comprovantes.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: MidiaJur (31/12/2026).\n\n#golpe #falsacentral #fraudebancaria #direitodoconsumidor #emprestimo #LCAssessoria",
+   "validar_juridico": false,
    "status": "pendente",
    "tentativas": 0,
    "resultado": {},
