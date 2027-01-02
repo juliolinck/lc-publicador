@@ -4910,10 +4910,10 @@
    "capa": "midia/R16/capa.jpg",
    "legenda": "Caiu um empréstimo que você não pediu? Não use o dinheiro, registre reclamação no banco e guarde o protocolo.\nPode ser fraude: registre boletim de ocorrência e guarde extratos e conversas.\n\n💬 Isso já aconteceu com alguém da sua família? Responda SIM ou NÃO.\n👉 Comente GOLPE que a gente te manda no direct o passo a passo.\n\nLC Assessoria · revisão de contratos bancários · Porto Alegre/RS\nAnálise do seu contrato pelo WhatsApp (link na bio).\n\n#emprestimonaosolicitado #fraudebancaria #golpe #portoalegre",
    "validar_juridico": false,
-   "status": "pendente",
+   "status": "perdido",
    "tentativas": 0,
    "resultado": {},
-   "erro": ""
+   "erro": "passou 6:05:42.386140 do horário sem ser publicado"
   },
   {
    "id": "R51",
