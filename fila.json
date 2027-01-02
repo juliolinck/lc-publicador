@@ -4916,6 +4916,25 @@
    "erro": "passou 6:05:42.386140 do horário sem ser publicado"
   },
   {
+   "id": "N111",
+   "titulo": "BC: nova regra do rotativo do cartão já vale",
+   "tipo": "carrossel",
+   "quando_utc": "2027-01-02T14:00:00Z",
+   "quando_local": "02/01/2027 11:00",
+   "arquivos": [
+    "midia/N111/01.jpg",
+    "midia/N111/02.jpg",
+    "midia/N111/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "Começou a valer em 1º de janeiro a primeira etapa da Resolução BCB nº 610/2026. Bancos, fintechs e emissoras de cartão passam a considerar as operações de crédito do cliente em todo o sistema financeiro, inclusive o uso do rotativo em outras instituições.\n\nA redução de limite vem na segunda etapa, a partir de 1º de julho: atinge quem financiou no rotativo três ou mais faturas, com vencimentos em meses distintos, nos seis meses anteriores. O cliente deve ser avisado antes, e a regra não significa corte automático por um único atraso.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: Times Brasil (01/01/2027).\n\n#cartaodecredito #rotativo #bancocentral #dividas #limite #LCAssessoria",
+   "validar_juridico": false,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
    "id": "R51",
    "titulo": "Cobrança de madrugada e ameaça: isso não pode",
    "tipo": "reel",
@@ -4927,6 +4946,25 @@
    "capa": "midia/R51/capa.jpg",
    "legenda": "Ligam de madrugada cobrando ou fazem ameaça? Isso não pode. 📵\n\nDever não autoriza cobrança com ameaça, constrangimento ou que interfira no seu trabalho e descanso (CDC, arts. 42 e 71).\nRegistre data, hora e prints, e reclame no SAC, na ouvidoria, no Banco Central, no consumidor.gov.br ou no Procon.\n\n💬 Você já recebeu cobrança fora de hora? Responda SIM ou NÃO.\n👉 Comente CONTRATO que a gente te manda no direct onde reclamar.\n\nLC Assessoria · revisão de contratos bancários · Porto Alegre/RS\nAnálise do seu contrato pelo WhatsApp (link na bio).\n\n#cobrancaabusiva #direitodoconsumidor #dividas #portoalegre",
    "validar_juridico": true,
+   "status": "pendente",
+   "tentativas": 0,
+   "resultado": {},
+   "erro": ""
+  },
+  {
+   "id": "N112",
+   "titulo": "BC: crédito para empresas deve crescer 5,7% em 2027",
+   "tipo": "carrossel",
+   "quando_utc": "2027-01-02T20:00:00Z",
+   "quando_local": "02/01/2027 17:00",
+   "arquivos": [
+    "midia/N112/01.jpg",
+    "midia/N112/02.jpg",
+    "midia/N112/03.jpg"
+   ],
+   "capa": "",
+   "legenda": "O Banco Central reduziu de 7,7% para 5,7% a projeção de crescimento do crédito para empresas em 2027, segundo o Relatório de Política Monetária de dezembro. Os juros médios do crédito livre às empresas chegaram a 25% ao ano em novembro.\n\nPara a pequena empresa, o custo pesa mais nas linhas de curto prazo: em outubro, o capital de giro de até 365 dias estava em 25,2% ao ano e o cheque especial empresarial, em 365,8%.\n\nDiagnóstico do seu contrato pelo WhatsApp (link na bio).\n\nFonte: IstoÉ Dinheiro (30/12/2026).\n\n#creditoempresarial #capitaldegiro #pequenasempresas #bancocentral #juros #LCAssessoria",
+   "validar_juridico": false,
    "status": "pendente",
    "tentativas": 0,
    "resultado": {},
